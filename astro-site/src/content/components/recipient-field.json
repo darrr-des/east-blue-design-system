@@ -20,7 +20,8 @@
       "text": "Both trailing icons are non-swappable rectangles (C6). This blocks direct native property mapping for icon slots."
     },
     "navGroup": "Form Elements",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/recipient-field-cover.png"
   },
   "overview": {
     "inContextNote": "How the Recipient Field appears in a real product screen — the Send to row on Express Send, number above name, with contacts and QR actions trailing.",
@@ -1638,11 +1639,15 @@
     "usageGuidelines": [
       {
         "doText": "Use Recipient Field for contact/number entry in money transfer flows (Send Money, Pay Bills, Buy Load). The two-line layout with trailing icons is purpose-built for this context.",
-        "dontText": "Use Recipient Field for general text input — use Input Field or Labeled Field instead. The 56px height and icon slots add unnecessary weight for simple text entry."
+        "dontText": "Use Recipient Field for general text input — use Input Field or Labeled Field instead. The 56px height and icon slots add unnecessary weight for simple text entry.",
+        "doImage": "/assets/previews/recipient-field-g1-do.png",
+        "dontImage": "/assets/previews/recipient-field-g1-dont.png"
       },
       {
         "doText": "Provide meaningful trailing icons (e.g. contacts picker, QR scanner) that match the field's purpose. Both slots should have distinct actions.",
-        "dontText": "Leave icon placeholders as-is in production — they are design placeholders only. Always replace with real icon instances before handoff."
+        "dontText": "Leave icon placeholders as-is in production — they are design placeholders only. Always replace with real icon instances before handoff.",
+        "doImage": "/assets/previews/recipient-field-g2-do.png",
+        "dontImage": "/assets/previews/recipient-field-g2-dont.png"
       }
     ],
     "scorecard": [

@@ -20,7 +20,8 @@
       "text": "Two variants — Surface Brand and Default — with hasLabeledField and hasIcon booleans. Layer names match across both surfaces, so each exposes as one property. Every criterion is ready or not applicable; nothing outstanding."
     },
     "navGroup": "Header",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/header-transaction-cover.png"
   },
   "overview": {
     "inContextNote": "How the Detail Hero appears in a real product screen — the Brand surface atop Transaction history request, with the destination email as its labeled field.",
@@ -832,15 +833,21 @@
     "usageGuidelines": [
       {
         "doText": "Use Brand at the top of a transaction detail screen; Default when the hero sits below a Brand app bar.",
-        "dontText": "Don’t stack a Brand hero under a Brand app bar — two blues merge."
+        "dontText": "Don’t stack a Brand hero under a Brand app bar — two blues merge.",
+        "doImage": "/assets/previews/header-transaction-g1-do.png",
+        "dontImage": "/assets/previews/header-transaction-g1-dont.png"
       },
       {
         "doText": "Keep the Title to one line; the 26 px line-height is sized for one.",
-        "dontText": "Don’t put the amount in the Title — that is the Value row."
+        "dontText": "Don’t put the amount in the Title — that is the Value row.",
+        "doImage": "/assets/previews/header-transaction-g2-do.png",
+        "dontImage": "/assets/previews/header-transaction-g2-dont.png"
       },
       {
         "doText": "Use the single Label / Value row for the one fact the user came for.",
-        "dontText": "Don’t add rows — the set builds one SenderDetails row by design (v2.x)."
+        "dontText": "Don’t add rows — the set builds one SenderDetails row by design (v2.x).",
+        "doImage": "/assets/previews/header-transaction-g3-do.png",
+        "dontImage": "/assets/previews/header-transaction-g3-dont.png"
       }
     ],
     "scorecard": [

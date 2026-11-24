@@ -20,7 +20,8 @@
       "text": "All four DS Health traits pass and nothing is open. Every status carries the same <code>leading-icon</code> with its own glyph, <code>Disabled</code> is a status, and the set is a clean <code>Status</code> × <code>Size</code> matrix."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/subtext-message-cover.png"
   },
   "overview": {
     "inContextNote": "How the subtext message appears in a real product screen — helper text under the Email Address field on Verification Requirements, telling the user why the field matters.",
@@ -787,19 +788,27 @@
     "usageGuidelines": [
       {
         "doText": "Put the message in the parent field’s <code>supportingText</code> slot so validation state and message stay colocated.",
-        "dontText": "Don’t render it as a separate sibling under a field — the field can’t coordinate its <code>Disabled</code> or error state with an external peer."
+        "dontText": "Don’t render it as a separate sibling under a field — the field can’t coordinate its <code>Disabled</code> or error state with an external peer.",
+        "doImage": "/assets/previews/subtext-message-g1-do.png",
+        "dontImage": "/assets/previews/subtext-message-g1-dont.png"
       },
       {
         "doText": "Match <code>Size</code> to the field it sits under — <code>Small</code> (10 / 15) for dense forms, <code>Default</code> (12 / 18) otherwise.",
-        "dontText": "Don’t expect <code>Size</code> to change the height. Both sizes are 22px tall with the same 16px icon; only the type scale moves."
+        "dontText": "Don’t expect <code>Size</code> to change the height. Both sizes are 22px tall with the same 16px icon; only the type scale moves.",
+        "doImage": "/assets/previews/subtext-message-g2-do.png",
+        "dontImage": "/assets/previews/subtext-message-g2-dont.png"
       },
       {
         "doText": "Write the condition into the message — \"Enter 11 digits, starting with 09\". Use <code>Default</code> for ambient hints and <code>Success</code> for meaningful post-validation confirmation.",
-        "dontText": "Don’t rely on the icon to say which status this is. All four statuses ship the same <code>Checkmark (Circular)</code> glyph, recoloured."
+        "dontText": "Don’t rely on the icon to say which status this is. All four statuses ship the same <code>Checkmark (Circular)</code> glyph, recoloured.",
+        "doImage": "/assets/previews/subtext-message-g3-do.png",
+        "dontImage": "/assets/previews/subtext-message-g3-dont.png"
       },
       {
         "doText": "Turn <code>hasTrailingLabel</code> on for a right-aligned counter or unit that belongs with the message — it shares the message’s colour and type style.",
-        "dontText": "Don’t put a second sentence in the trailing label. It is right-aligned in the same 22px row and will collide with a long message."
+        "dontText": "Don’t put a second sentence in the trailing label. It is right-aligned in the same 22px row and will collide with a long message.",
+        "doImage": "/assets/previews/subtext-message-g4-do.png",
+        "dontImage": "/assets/previews/subtext-message-g4-dont.png"
       }
     ],
     "scorecard": [

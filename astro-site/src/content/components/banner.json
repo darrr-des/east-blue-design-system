@@ -20,7 +20,8 @@
       "text": "The rebuild replaces five yes / no axes with <code>Action</code>, <code>State</code> and three slots. Open: a fixed 160 height, spacer instances, <code>hasLeadingAsset</code> as a variant, and states drawn with a blended artwork copy."
     },
     "navGroup": "",
-    "navIconSvg": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"2\" y=\"8\" width=\"28\" height=\"16\" rx=\"2\" fill=\"#EEF3FB\" stroke=\"#B8CFF8\" stroke-width=\"1\"/>\n      <circle cx=\"8\" cy=\"16\" r=\"4\" fill=\"#005CE5\"/>\n      <rect x=\"14\" y=\"12\" width=\"12\" height=\"2\" rx=\"1\" fill=\"#072592\"/>\n      <rect x=\"14\" y=\"16\" width=\"10\" height=\"1.5\" rx=\"0.75\" fill=\"#6780A9\"/>\n      <rect x=\"14\" y=\"20\" width=\"6\" height=\"1.5\" rx=\"0.75\" fill=\"#005CE5\"/>\n    </svg>"
+    "navIconSvg": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"2\" y=\"8\" width=\"28\" height=\"16\" rx=\"2\" fill=\"#EEF3FB\" stroke=\"#B8CFF8\" stroke-width=\"1\"/>\n      <circle cx=\"8\" cy=\"16\" r=\"4\" fill=\"#005CE5\"/>\n      <rect x=\"14\" y=\"12\" width=\"12\" height=\"2\" rx=\"1\" fill=\"#072592\"/>\n      <rect x=\"14\" y=\"16\" width=\"10\" height=\"1.5\" rx=\"0.75\" fill=\"#6780A9\"/>\n      <rect x=\"14\" y=\"20\" width=\"6\" height=\"1.5\" rx=\"0.75\" fill=\"#005CE5\"/>\n    </svg>",
+    "coverImage": "/assets/previews/banner-cover.png"
   },
   "overview": {
     "inContextNote": "How the banner appears in real product screens — Set Reminder with a link, a GGives promo with a preamble, Invite friends to GForest with a button, and Pay with GCash full width.",
@@ -1508,19 +1509,27 @@
     "usageGuidelines": [
       {
         "doText": "Use Banner for a promo or info message between content sections.",
-        "dontText": "Don’t use it for an urgent or blocking message — use Alert or Visual Popup."
+        "dontText": "Don’t use it for an urgent or blocking message — use Alert or Visual Popup.",
+        "doImage": "/assets/previews/banner-g1-do.png",
+        "dontImage": "/assets/previews/banner-g1-dont.png"
       },
       {
         "doText": "Give it one Action — a Button, a Link, or none.",
-        "dontText": "Don’t add a second call to action inside the artwork or the copy."
+        "dontText": "Don’t add a second call to action inside the artwork or the copy.",
+        "doImage": "/assets/previews/banner-g2-do.png",
+        "dontImage": "/assets/previews/banner-g2-dont.png"
       },
       {
         "doText": "Keep the heading to one or two lines and the blurb short — the card is 160 tall.",
-        "dontText": "Don’t bake text into the artwork; put it in the heading and blurb."
+        "dontText": "Don’t bake text into the artwork; put it in the heading and blurb.",
+        "doImage": "/assets/previews/banner-g3-do.png",
+        "dontImage": "/assets/previews/banner-g3-dont.png"
       },
       {
         "doText": "Use the preamble for context, like the product name (GGives).",
-        "dontText": "Don’t use the preamble as a second heading."
+        "dontText": "Don’t use the preamble as a second heading.",
+        "doImage": "/assets/previews/banner-g4-do.png",
+        "dontImage": "/assets/previews/banner-g4-dont.png"
       }
     ],
     "scorecard": [

@@ -20,7 +20,8 @@
       "text": "Four states on a 360 × 56 frame, with a Label text property, a hasClearButton boolean and a shared icon instance for the leading glyph. Closing C3 takes focused, error and disabled token sub-modes; C5 takes a filled-but-unfocused state."
     },
     "navGroup": "Form Elements",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/search-field-cover.png"
   },
   "overview": {
     "inContextNote": "How the Search Field appears in a real product screen — filtering the bank list on Bank Transfer, empty with its placeholder showing.",
@@ -711,11 +712,15 @@
     "usageGuidelines": [
       {
         "doText": "Use Search Field for free-text query input that filters or retrieves results. Show the clear (X) button only when the field has content.",
-        "dontText": "Use Search Field for destinations that don't actually filter or search. Use Input Field for generic text entry."
+        "dontText": "Use Search Field for destinations that don't actually filter or search. Use Input Field for generic text entry.",
+        "doImage": "/assets/previews/search-field-g1-do.png",
+        "dontImage": "/assets/previews/search-field-g1-dont.png"
       },
       {
         "doText": "Pair with a results region below the field and announce result counts to assistive tech when the query updates.",
-        "dontText": "Ship the placeholder circle in the trailing slot — always swap to a real Clear / Cancel icon before publishing a screen."
+        "dontText": "Ship the placeholder circle in the trailing slot — always swap to a real Clear / Cancel icon before publishing a screen.",
+        "doImage": "/assets/previews/search-field-g2-do.png",
+        "dontImage": "/assets/previews/search-field-g2-dont.png"
       }
     ],
     "scorecard": [

@@ -20,7 +20,8 @@
       "text": "TrailingContent None, Badge, Link, Icon × Size SM, LG × Status Default, Error, Warning — all 24 combinations built, plus two booleans and two text properties. Closing C3 needs a Dev Mode check that the colours are token-bound."
     },
     "navGroup": "Form Elements",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/view-only-field-cover.png"
   },
   "overview": {
     "inContextNote": "How the View Only Field appears in a real product screen — stacked read-only rows on Share your information, label above value.",
@@ -921,11 +922,15 @@
     "usageGuidelines": [
       {
         "doText": "Use View Only Field to display verified or system-set data (phone number, email, account status) where the user shouldn't edit directly.",
-        "dontText": "Use for editable input — use Input Field, Labeled Field, or Select Field instead. Read-only fields imply the value is final or managed elsewhere."
+        "dontText": "Use for editable input — use Input Field, Labeled Field, or Select Field instead. Read-only fields imply the value is final or managed elsewhere.",
+        "doImage": "/assets/previews/view-only-field-g1-do.png",
+        "dontImage": "/assets/previews/view-only-field-g1-dont.png"
       },
       {
         "doText": "Use the with Icon variant with a pencil to indicate the field can be edited in a separate screen — provides a clear tap target.",
-        "dontText": "Rely on the icon alone without an accessibility label — screen readers need to announce the trailing action's purpose."
+        "dontText": "Rely on the icon alone without an accessibility label — screen readers need to announce the trailing action's purpose.",
+        "doImage": "/assets/previews/view-only-field-g2-do.png",
+        "dontImage": "/assets/previews/view-only-field-g2-dont.png"
       }
     ],
     "scorecard": [

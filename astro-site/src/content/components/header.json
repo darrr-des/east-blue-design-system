@@ -20,7 +20,8 @@
       "text": "TrailingMedia None, Link, Icon, Edit × hasLeadingMedia, with hasPreamble, hasDescription and hasCounter booleans and two icon slots. Closing C6 takes flattening the shape_full boolean operation in the Edit icon."
     },
     "navGroup": "Header",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/header-cover.png"
   },
   "overview": {
     "inContextNote": "How the Section Header appears in a real product screen — opening sections on GCredit and Share your Information, with a preamble, a counter and an edit action.",
@@ -1863,19 +1864,27 @@
     "usageGuidelines": [
       {
         "doText": "Use Link when the section continues on another screen — \"View All\".",
-        "dontText": "Don’t use Link for an in-place action; that is Edit."
+        "dontText": "Don’t use Link for an in-place action; that is Edit.",
+        "doImage": "/assets/previews/header-g1-do.png",
+        "dontImage": "/assets/previews/header-g1-dont.png"
       },
       {
         "doText": "Turn hasCounter on only when the count changes what the user does next.",
-        "dontText": "Don’t show a static total in the counter."
+        "dontText": "Don’t show a static total in the counter.",
+        "doImage": "/assets/previews/header-g2-do.png",
+        "dontImage": "/assets/previews/header-g2-dont.png"
       },
       {
         "doText": "Keep the Title to one line inside the content width — 312 less leading and trailing media.",
-        "dontText": "Don’t wrap the title; move detail into Description."
+        "dontText": "Don’t wrap the title; move detail into Description.",
+        "doImage": "/assets/previews/header-g3-do.png",
+        "dontImage": "/assets/previews/header-g3-dont.png"
       },
       {
         "doText": "Use hasLeadingMedia for a section icon or avatar at 46 × 46.",
-        "dontText": "Don’t put an illustration in Image-Slot; the frame is fixed at 46."
+        "dontText": "Don’t put an illustration in Image-Slot; the frame is fixed at 46.",
+        "doImage": "/assets/previews/header-g4-do.png",
+        "dontImage": "/assets/previews/header-g4-dont.png"
       }
     ],
     "scorecard": [

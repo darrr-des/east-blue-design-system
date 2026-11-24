@@ -20,7 +20,8 @@
       "text": "Alignment × LogoType × Label × Description, authored as a curated seven-variant set rather than the full 36. Property and layer naming follow the guidelines. Closing C6 takes vector partner logos in place of the raster fills."
     },
     "navGroup": "Header",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/footer-cover.png"
   },
   "overview": {
     "inContextNote": "How the Footer appears in a real product screen — closing two GCash screens, one centred with a help link, one left-aligned with a partner logo and licence text.",
@@ -871,15 +872,21 @@
     "usageGuidelines": [
       {
         "doText": "Use Left with a Default description for regulatory disclaimers under a form.",
-        "dontText": "Don’t centre a three-line disclaimer — Center is for a logo row."
+        "dontText": "Don’t centre a three-line disclaimer — Center is for a logo row.",
+        "doImage": "/assets/previews/footer-g1-do.png",
+        "dontImage": "/assets/previews/footer-g1-dont.png"
       },
       {
         "doText": "Use Group when two brands share the screen; Single for one partner.",
-        "dontText": "Don’t add a third logo — the group instance holds two."
+        "dontText": "Don’t add a third logo — the group instance holds two.",
+        "doImage": "/assets/previews/footer-g2-do.png",
+        "dontImage": "/assets/previews/footer-g2-dont.png"
       },
       {
         "doText": "Use Description Link for the one help-centre pointer.",
-        "dontText": "Don’t put two links in one footer."
+        "dontText": "Don’t put two links in one footer.",
+        "doImage": "/assets/previews/footer-g3-do.png",
+        "dontImage": "/assets/previews/footer-g3-dont.png"
       }
     ],
     "scorecard": [

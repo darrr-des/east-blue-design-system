@@ -20,7 +20,8 @@
       "text": "Eight variants — Size LG/MD × State Default, Focused, Disabled, Error — with four booleans for the label, the subtext and both currency affordances. All four traits pass. Closing C3 needs a Dev Mode check that the colours are token-bound."
     },
     "navGroup": "Form Elements",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/amount-text-field-cover.png"
   },
   "overview": {
     "inContextNote": "How the Amount Text Field appears in a real product screen — the GLoan repayment amount, with its label above and the wallet balance as subtext beneath.",
@@ -801,11 +802,15 @@
     "usageGuidelines": [
       {
         "doText": "Use .decimalPad / KeyboardType.Decimal so users can enter fractional pesos without switching keyboards.",
-        "dontText": "Use Amount Text Field for phone numbers, account numbers, or non-currency numerics — it hard-codes the peso glyph and currency formatting."
+        "dontText": "Use Amount Text Field for phone numbers, account numbers, or non-currency numerics — it hard-codes the peso glyph and currency formatting.",
+        "doImage": "/assets/previews/amount-text-field-g1-do.png",
+        "dontImage": "/assets/previews/amount-text-field-g1-dont.png"
       },
       {
         "doText": "Pair Large size with a label above and a hint subtext below for hero entry screens (Send Money, Cash-In).",
-        "dontText": "Drop the peso glyph on Default size to \"save space\" — the glyph is the primary signal that the input expects currency."
+        "dontText": "Drop the peso glyph on Default size to \"save space\" — the glyph is the primary signal that the input expects currency.",
+        "doImage": "/assets/previews/amount-text-field-g2-do.png",
+        "dontImage": "/assets/previews/amount-text-field-g2-dont.png"
       }
     ],
     "scorecard": [

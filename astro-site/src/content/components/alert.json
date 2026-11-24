@@ -20,7 +20,8 @@
       "text": "All four DS Health traits pass and nothing is open. A complete 90-variant <code>Type</code> × <code>Style</code> × <code>Content</code> × <code>Size</code> matrix, with two slots and four booleans for the icons, the action and the accent border."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/alert-cover.png"
   },
   "overview": {
     "inContextNote": "How the alert appears in real product screens — a Warning card that GSave jr. is unavailable, and an Information alert with an accent border reminding that a GLoan payment is due soon.",
@@ -1609,19 +1610,27 @@
     "usageGuidelines": [
       {
         "doText": "Use Card inside content, Banner edge-to-edge under an app bar.",
-        "dontText": "Don’t nest a Banner inside a card — its square corners are meant for the screen edge."
+        "dontText": "Don’t nest a Banner inside a card — its square corners are meant for the screen edge.",
+        "doImage": "/assets/previews/alert-g1-do.png",
+        "dontImage": "/assets/previews/alert-g1-dont.png"
       },
       {
         "doText": "Pick Type by what the user must do: Error blocks, Warning cautions, Information tells, Success confirms, Neutral notes.",
-        "dontText": "Don’t use Error for a tip."
+        "dontText": "Don’t use Error for a tip.",
+        "doImage": "/assets/previews/alert-g2-do.png",
+        "dontImage": "/assets/previews/alert-g2-dont.png"
       },
       {
         "doText": "Keep the title to one line at 360 px; Description carries the detail.",
-        "dontText": "Don’t put a sentence in the title."
+        "dontText": "Don’t put a sentence in the title.",
+        "doImage": "/assets/previews/alert-g3-do.png",
+        "dontImage": "/assets/previews/alert-g3-dont.png"
       },
       {
         "doText": "Use Size Small in dense forms, Large in page-level notices.",
-        "dontText": "Don’t mix sizes on one screen."
+        "dontText": "Don’t mix sizes on one screen.",
+        "doImage": "/assets/previews/alert-g4-do.png",
+        "dontImage": "/assets/previews/alert-g4-dont.png"
       }
     ],
     "scorecard": [

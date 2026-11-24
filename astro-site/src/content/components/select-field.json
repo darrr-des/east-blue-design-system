@@ -20,7 +20,8 @@
       "text": "Peso sign uses BOOLEAN_OPERATION instead of vector (C6). Flag uses raster IMAGE fill (C6). These block clean native mapping."
     },
     "navGroup": "Form Elements",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/select-field-cover.png"
   },
   "overview": {
     "inContextNote": "How the Select Field appears in a real product screen — two drop-downs on GLoan, one filled with a peso amount and one still on its placeholder.",
@@ -1659,11 +1660,15 @@
     "usageGuidelines": [
       {
         "doText": "Use Select Field for currency amount selection where the peso sign and flag indicator provide essential context for the user.",
-        "dontText": "Use Select Field for free-text entry — use Input Field instead. Select Field is for predefined selection only."
+        "dontText": "Use Select Field for free-text entry — use Input Field instead. Select Field is for predefined selection only.",
+        "doImage": "/assets/previews/select-field-g1-do.png",
+        "dontImage": "/assets/previews/select-field-g1-dont.png"
       },
       {
         "doText": "Show error state with a helper text message below the field explaining the validation issue (e.g. \"Minimum amount is 1.00\").",
-        "dontText": "Hide the peso sign or flag — these are essential visual cues that distinguish this field from a generic dropdown."
+        "dontText": "Hide the peso sign or flag — these are essential visual cues that distinguish this field from a generic dropdown.",
+        "doImage": "/assets/previews/select-field-g2-do.png",
+        "dontImage": "/assets/previews/select-field-g2-dont.png"
       }
     ],
     "scorecard": [

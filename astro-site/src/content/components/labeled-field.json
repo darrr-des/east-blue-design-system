@@ -20,7 +20,8 @@
       "text": "Trailing icon uses a rectangle placeholder instead of a swappable icon instance (C6). Closing it takes a real icon slot on both the leading and trailing containers."
     },
     "navGroup": "Form Elements",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/labeled-field-cover.png"
   },
   "overview": {
     "inContextNote": "How the Labeled Field appears in a real product screen — the Amount row on Scheduled Transfer, with PHP as the label and the amount beside it.",
@@ -1711,11 +1712,15 @@
     "usageGuidelines": [
       {
         "doText": "Use Labeled Field when the input needs a persistent label above the value, a leading icon for context, and an optional action button.",
-        "dontText": "Use Labeled Field for simple text entry — use Input Field instead. Labeled Field is for complex form rows with icon context."
+        "dontText": "Use Labeled Field for simple text entry — use Input Field instead. Labeled Field is for complex form rows with icon context.",
+        "doImage": "/assets/previews/labeled-field-g1-do.png",
+        "dontImage": "/assets/previews/labeled-field-g1-dont.png"
       },
       {
         "doText": "Provide meaningful icons in the leading and trailing slots — they help users identify the field purpose at a glance.",
-        "dontText": "Leave the icon placeholders as-is in production — always swap in a contextual icon or hide the slot."
+        "dontText": "Leave the icon placeholders as-is in production — always swap in a contextual icon or hide the slot.",
+        "doImage": "/assets/previews/labeled-field-g2-do.png",
+        "dontImage": "/assets/previews/labeled-field-g2-dont.png"
       }
     ],
     "scorecard": [

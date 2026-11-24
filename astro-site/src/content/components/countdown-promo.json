@@ -20,7 +20,8 @@
       "text": "A card that composes <code>Countdown</code> with a title, <code>⤷ ActionSlot</code> and <code>⤷ CloseSlot</code>. Open: the action is a Button - XSmall overridden into a 360 × 24 square bar, so it can’t map to <code>EBButton</code> yet."
     },
     "navGroup": "Countdown",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/countdown-promo-cover.png"
   },
   "overview": {
     "inContextNote": "How the countdown promo appears in real product screens — “Hurry up! Sale ends in:” above Flash Deals on the Promo Page, once with a Show now! bar and once on the blue header.",
@@ -962,15 +963,21 @@
     "usageGuidelines": [
       {
         "doText": "Let the card pick the countdown treatment that contrasts with it — pale timer on the blue card, bold timer on the white one.",
-        "dontText": "Don't match the timer to the card; it will disappear into its own background."
+        "dontText": "Don't match the timer to the card; it will disappear into its own background.",
+        "doImage": "/assets/previews/countdown-promo-g1-do.png",
+        "dontImage": "/assets/previews/countdown-promo-g1-dont.png"
       },
       {
         "doText": "Use High for one headline promotion per surface.",
-        "dontText": "Don't stack two High cards — competing urgency reads as neither."
+        "dontText": "Don't stack two High cards — competing urgency reads as neither.",
+        "doImage": "/assets/previews/countdown-promo-g2-do.png",
+        "dontImage": "/assets/previews/countdown-promo-g2-dont.png"
       },
       {
         "doText": "Give the dismiss control a defined lifetime.",
-        "dontText": "Don't ship a close button that brings the card back on the next launch."
+        "dontText": "Don't ship a close button that brings the card back on the next launch.",
+        "doImage": "/assets/previews/countdown-promo-g3-do.png",
+        "dontImage": "/assets/previews/countdown-promo-g3-dont.png"
       }
     ],
     "scorecard": [

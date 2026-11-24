@@ -20,7 +20,8 @@
       "text": "A header with a title and optional button over a <code>⤷ CarouselSlot</code> of cards, named to match Ad Space. Still open: nothing in it is specific to ads — it is the generic rail pattern, to revisit with the Carousel family."
     },
     "navGroup": "Ad Space",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/ad-carousel-cover.png"
   },
   "overview": {
     "inContextNote": "How the ad carousel appears in a real product screen — a row of scrolling ads under You’ll Love This!, each with an image, a title and a description.",
@@ -485,15 +486,21 @@
     "usageGuidelines": [
       {
         "doText": "Use Promo cards when the rail should read as scrollable — about 96px of the next card stays visible.",
-        "dontText": "Don't expect a peek from Banner cards; at 320 wide they fill the rail by design."
+        "dontText": "Don't expect a peek from Banner cards; at 320 wide they fill the rail by design.",
+        "doImage": "/assets/previews/ad-carousel-g1-do.png",
+        "dontImage": "/assets/previews/ad-carousel-g1-dont.png"
       },
       {
         "doText": "Let the heading describe the whole rail, and switch off the card titles inside it.",
-        "dontText": "Don't repeat the same wording in the rail heading and in every card."
+        "dontText": "Don't repeat the same wording in the rail heading and in every card.",
+        "doImage": "/assets/previews/ad-carousel-g2-do.png",
+        "dontImage": "/assets/previews/ad-carousel-g2-dont.png"
       },
       {
         "doText": "Turn on the button only when there is somewhere further to go.",
-        "dontText": "Don't ship a \"Show more\" that leads back to the same surface."
+        "dontText": "Don't ship a \"Show more\" that leads back to the same surface.",
+        "doImage": "/assets/previews/ad-carousel-g3-do.png",
+        "dontImage": "/assets/previews/ad-carousel-g3-dont.png"
       }
     ],
     "scorecard": [

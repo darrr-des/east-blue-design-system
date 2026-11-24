@@ -20,7 +20,8 @@
       "text": "<code>Layout</code> Stacked puts the number above its label, Inline sets them side by side. <code>Value</code> and <code>UnitLabel</code> are text properties, and <code>hasUnitLabel</code> hides the label in Stacked."
     },
     "navGroup": "Countdown",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/countdown-unit-cover.png"
   },
   "overview": {
     "inContextNote": "How the countdown unit appears in real product screens — each part of the Flash Deals pill, and each box under “Starts in” on the Promo Page, is one unit.",
@@ -674,11 +675,15 @@
     "usageGuidelines": [
       {
         "doText": "Pass the number and the unit separately so the platform can localise the label.",
-        "dontText": "Don't pass a preformatted \"00d\" string — it can't be translated or re-laid-out."
+        "dontText": "Don't pass a preformatted \"00d\" string — it can't be translated or re-laid-out.",
+        "doImage": "/assets/previews/countdown-unit-g1-do.png",
+        "dontImage": "/assets/previews/countdown-unit-g1-dont.png"
       },
       {
         "doText": "Keep two digits, including the leading zero.",
-        "dontText": "Don't let the width change as the value drops; the row will jitter every second."
+        "dontText": "Don't let the width change as the value drops; the row will jitter every second.",
+        "doImage": "/assets/previews/countdown-unit-g2-do.png",
+        "dontImage": "/assets/previews/countdown-unit-g2-dont.png"
       }
     ],
     "scorecard": [

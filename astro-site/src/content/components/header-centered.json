@@ -20,7 +20,8 @@
       "text": "Two variants — Surface Brand and Default — with a hasLabeledField boolean. Title, Label and Value are named alike on both surfaces, so each exposes as one property. Every criterion is ready or not applicable; nothing outstanding."
     },
     "navGroup": "Header",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/header-centered-cover.png"
   },
   "overview": {
     "inContextNote": "How the Page Banner appears in a real product screen — heading two Pay Bills screens with Globe Postpaid, once on the Default surface and once on Brand.",
@@ -719,15 +720,21 @@
     "usageGuidelines": [
       {
         "doText": "Use Brand at the top of a section screen; Default when the banner sits under a Brand app bar.",
-        "dontText": "Don’t stack Brand under Brand — two blues merge."
+        "dontText": "Don’t stack Brand under Brand — two blues merge.",
+        "doImage": "/assets/previews/header-centered-g1-do.png",
+        "dontImage": "/assets/previews/header-centered-g1-dont.png"
       },
       {
         "doText": "Keep the Title to one line; 26 px line-height is sized for one.",
-        "dontText": "Don’t put a sentence in the title — the subtitle row carries the fact."
+        "dontText": "Don’t put a sentence in the title — the subtitle row carries the fact.",
+        "doImage": "/assets/previews/header-centered-g2-do.png",
+        "dontImage": "/assets/previews/header-centered-g2-dont.png"
       },
       {
         "doText": "Use the Label / Value pair for the one figure the page is about.",
-        "dontText": "Don’t add a second subtitle row — the set builds one."
+        "dontText": "Don’t add a second subtitle row — the set builds one.",
+        "doImage": "/assets/previews/header-centered-g3-do.png",
+        "dontImage": "/assets/previews/header-centered-g3-dont.png"
       }
     ],
     "scorecard": [

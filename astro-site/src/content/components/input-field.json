@@ -20,7 +20,8 @@
       "text": "isFilled uses Yes/No instead of true/false (C2). Property naming blocks direct Swift Bool / Kotlin Boolean mapping."
     },
     "navGroup": "Form Elements",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/input-field-cover.png"
   },
   "overview": {
     "inContextNote": "How the Input Field appears in a real product screen — the Add Bank Account form, stacking a filled field, a focused one and two still empty.",
@@ -1630,11 +1631,15 @@
     "usageGuidelines": [
       {
         "doText": "Pair with a visible label above or inside the field. Use placeholder text to hint at expected input format.",
-        "dontText": "Use placeholder text as the only label — it disappears on focus and fails accessibility."
+        "dontText": "Use placeholder text as the only label — it disappears on focus and fails accessibility.",
+        "doImage": "/assets/previews/input-field-g1-do.png",
+        "dontImage": "/assets/previews/input-field-g1-dont.png"
       },
       {
         "doText": "Show error state with a helper text message below the field explaining what needs to be corrected.",
-        "dontText": "Use Input Field for selection — use Select Field instead. Input Field is for free-text entry only."
+        "dontText": "Use Input Field for selection — use Select Field instead. Input Field is for free-text entry only.",
+        "doImage": "/assets/previews/input-field-g2-do.png",
+        "dontImage": "/assets/previews/input-field-g2-dont.png"
       }
     ],
     "scorecard": [

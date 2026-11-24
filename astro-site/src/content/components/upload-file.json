@@ -20,7 +20,8 @@
       "text": "Status Default, Uploading, Error, Uploaded × State Default, Focused, Disabled, with four booleans and a Thumbnail-Slot — eight of the twelve combinations built. Closing C3 needs a Dev Mode check that the colours are token-bound."
     },
     "navGroup": "Form Elements",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/upload-file-cover.png"
   },
   "overview": {
     "inContextNote": "How the Upload File appears in a real product screen — document upload on Verification Requirements, shown empty, uploading at 20%, and uploaded.",
@@ -1158,15 +1159,21 @@
     "usageGuidelines": [
       {
         "doText": "Use the thumbnail slot for image uploads (ID photos, receipts) so users can verify the correct file was picked.",
-        "dontText": "Show a generic thumbnail placeholder as the final state — either show the real thumbnail or use the plain uploaded state with just the filename."
+        "dontText": "Show a generic thumbnail placeholder as the final state — either show the real thumbnail or use the plain uploaded state with just the filename.",
+        "doImage": "/assets/previews/upload-file-g1-do.png",
+        "dontImage": "/assets/previews/upload-file-g1-dont.png"
       },
       {
         "doText": "Always pair the default state with subtext listing accepted formats and size limits so users don't discover constraints only via error state.",
-        "dontText": "Let users attempt uploads silently only to show an error — preempt format / size violations on the client side."
+        "dontText": "Let users attempt uploads silently only to show an error — preempt format / size violations on the client side.",
+        "doImage": "/assets/previews/upload-file-g2-do.png",
+        "dontImage": "/assets/previews/upload-file-g2-dont.png"
       },
       {
         "doText": "Use the error state for client-side validation failures (size, format). Show a specific error message indicating what needs to change.",
-        "dontText": "Use the error state for network failures during upload — those are transient. Show a toast or retry affordance instead."
+        "dontText": "Use the error state for network failures during upload — those are transient. Show a toast or retry affordance instead.",
+        "doImage": "/assets/previews/upload-file-g3-do.png",
+        "dontImage": "/assets/previews/upload-file-g3-dont.png"
       }
     ],
     "scorecard": [

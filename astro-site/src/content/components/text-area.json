@@ -20,7 +20,8 @@
       "text": "Eight variants — State Default, Focused, Error, Disabled × hasValue — with hasLabel and hasSubtext booleans, and label and subtext as shared instances. Closing C3 needs a Dev Mode check that the colours are token-bound."
     },
     "navGroup": "Form Elements",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/text-area-cover.png"
   },
   "overview": {
     "inContextNote": "How the Text Area appears in a real product screen — the optional message on a send-money flow, with helper text and a 0/300 counter beneath.",
@@ -881,15 +882,21 @@
     "usageGuidelines": [
       {
         "doText": "Use for free-form responses expected to exceed one line — feedback, comments, messages, notes.",
-        "dontText": "Use for short structured inputs (name, phone, code) — Input Field's single-line default is more appropriate and faster to fill."
+        "dontText": "Use for short structured inputs (name, phone, code) — Input Field's single-line default is more appropriate and faster to fill.",
+        "doImage": "/assets/previews/text-area-g1-do.png",
+        "dontImage": "/assets/previews/text-area-g1-dont.png"
       },
       {
         "doText": "Turn `hasSubtext` off when there is nothing useful to say — an empty subtext row still reserves 22px and pushes the layout down.",
-        "dontText": "Turn `hasLabel` off to save space in a form — a field without a visible label leaves screen-reader users with only the placeholder, which disappears on focus."
+        "dontText": "Turn `hasLabel` off to save space in a form — a field without a visible label leaves screen-reader users with only the placeholder, which disappears on focus.",
+        "doImage": "/assets/previews/text-area-g2-do.png",
+        "dontImage": "/assets/previews/text-area-g2-dont.png"
       },
       {
         "doText": "Pair with a visible label above the field and a helper-text row below for character counts or format hints.",
-        "dontText": "Expect the field to be manually resizable — the desktop resize handle was removed in v2.2 because it had no touch equivalent. The field grows with its content within the platform's lineLimit / maxLines."
+        "dontText": "Expect the field to be manually resizable — the desktop resize handle was removed in v2.2 because it had no touch equivalent. The field grows with its content within the platform's lineLimit / maxLines.",
+        "doImage": "/assets/previews/text-area-g3-do.png",
+        "dontImage": "/assets/previews/text-area-g3-dont.png"
       }
     ],
     "scorecard": [

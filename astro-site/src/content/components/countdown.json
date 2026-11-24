@@ -20,7 +20,8 @@
       "text": "<code>Style</code> sets the layout (Per, One, Pill), <code>State</code> how much time is left, and <code>Surface</code> what it sits on. Per and One switch each unit with <code>hasDays</code> to <code>hasSeconds</code>; Pill always shows all four."
     },
     "navGroup": "Countdown",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/countdown-cover.png"
   },
   "overview": {
     "inContextNote": "How the countdown appears in real product screens — a Pill on the Flash Deals banner, and Per boxes under “Starts in” on the Promo Page.",
@@ -2007,15 +2008,21 @@
     "usageGuidelines": [
       {
         "doText": "Derive State from the deadline so it flips to Expiring and Expired on its own.",
-        "dontText": "Don't set State by hand — a timer that never changes state is worse than no timer."
+        "dontText": "Don't set State by hand — a timer that never changes state is worse than no timer.",
+        "doImage": "/assets/previews/countdown-g1-do.png",
+        "dontImage": "/assets/previews/countdown-g1-dont.png"
       },
       {
         "doText": "Pick Surface by what the countdown sits on: onLight for a white page, onColor for a coloured card.",
-        "dontText": "Don't wire Surface to the system theme — it is about the backdrop, not about dark mode."
+        "dontText": "Don't wire Surface to the system theme — it is about the backdrop, not about dark mode.",
+        "doImage": "/assets/previews/countdown-g2-do.png",
+        "dontImage": "/assets/previews/countdown-g2-dont.png"
       },
       {
         "doText": "Use Pill where space is tight and Per where the urgency is the point.",
-        "dontText": "Don't put Per inside a card that already has a heading and a button; it will fight them."
+        "dontText": "Don't put Per inside a card that already has a heading and a button; it will fight them.",
+        "doImage": "/assets/previews/countdown-g3-do.png",
+        "dontImage": "/assets/previews/countdown-g3-dont.png"
       }
     ],
     "scorecard": [
