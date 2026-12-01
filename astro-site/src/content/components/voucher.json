@@ -20,7 +20,8 @@
       "text": "<code>Orientation</code> × <code>AssetSize</code> × <code>State</code> in 12 variants; five booleans show the optional parts, and the artwork, status badge and discount badge are slots. The copy lives in the text layers."
     },
     "navGroup": "Voucher",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/voucher-cover.png"
   },
   "overview": {
     "inContextNote": "How the voucher appears in real product screens — horizontal Starbucks and Jollibee cards in the Voucher Pocket, and vertical Used and Expired cards under a Flash Deals countdown.",
@@ -1981,15 +1982,21 @@
     "usageGuidelines": [
       {
         "doText": "Use Vertical in grids and carousels, Horizontal in lists where each row needs a description.",
-        "dontText": "Don't put Horizontal in a two-column grid; at 312 wide it will not fit."
+        "dontText": "Don't put Horizontal in a two-column grid; at 312 wide it will not fit.",
+        "doImage": "/assets/previews/voucher-g1-do.png",
+        "dontImage": "/assets/previews/voucher-g1-dont.png"
       },
       {
         "doText": "Let State follow the voucher's own status.",
-        "dontText": "Don't set State by hand — an expired voucher showing as claimable is worse than no card."
+        "dontText": "Don't set State by hand — an expired voucher showing as claimable is worse than no card.",
+        "doImage": "/assets/previews/voucher-g2-do.png",
+        "dontImage": "/assets/previews/voucher-g2-dont.png"
       },
       {
         "doText": "Supply artwork through the asset slot.",
-        "dontText": "Don't burn the discount or the partner logo into the image; both have their own slots."
+        "dontText": "Don't burn the discount or the partner logo into the image; both have their own slots.",
+        "doImage": "/assets/previews/voucher-g3-do.png",
+        "dontImage": "/assets/previews/voucher-g3-dont.png"
       }
     ],
     "scorecard": [

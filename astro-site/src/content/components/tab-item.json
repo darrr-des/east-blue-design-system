@@ -20,7 +20,8 @@
       "text": "<code>State</code>, <code>Orientation</code>, <code>Size</code>, <code>Placement</code> and <code>isSelected</code> make 24 variants; <code>hasIcon</code>, <code>hasCounter</code> and <code>hasNotificationDot</code> switch the Icon Slot, a Counter instance and the red dot."
     },
     "navGroup": "Tabs",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/tab-item-cover.png"
   },
   "overview": {
     "inContextNote": "How tab items appear in real product screens — Upcoming and All Scheduled on Scheduled Payments, and Transactions, Tasks and Settings below the Express Send and Load shortcuts.",
@@ -1303,11 +1304,15 @@
     "usageGuidelines": [
       {
         "doText": "Use vertical orientation when tabs have icons + short labels (iconic nav). Use horizontal when labels are longer or icons aren't semantically needed.",
-        "dontText": "Mix orientations within the same Tabs container."
+        "dontText": "Mix orientations within the same Tabs container.",
+        "doImage": "/assets/previews/tab-item-g1-do.png",
+        "dontImage": "/assets/previews/tab-item-g1-dont.png"
       },
       {
         "doText": "Use counter for numeric indicators (unread counts, items). Use showBadge for \"new / unseen\" indicators where the count is unimportant.",
-        "dontText": "Stack counter + red-dot on the same tab — the counter already communicates \"there's something here.\""
+        "dontText": "Stack counter + red-dot on the same tab — the counter already communicates \"there's something here.\"",
+        "doImage": "/assets/previews/tab-item-g2-do.png",
+        "dontImage": "/assets/previews/tab-item-g2-dont.png"
       }
     ],
     "scorecard": [

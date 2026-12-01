@@ -20,7 +20,8 @@
       "text": "<code>hasLeadingIcon</code>, <code>hasTrailingElement</code>, <code>hasSubtext</code> and <code>hasTitleBlock</code> build all 16 combinations; the trailing icon is a <code>trailingElement</code> swap and <code>hasAsset</code> shows the background image."
     },
     "navGroup": "",
-    "navIconSvg": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"2\" y=\"4\" width=\"28\" height=\"10\" rx=\"2\" fill=\"#1972F9\"/>\n      <path d=\"M6 9l2-2 2 2\" stroke=\"#FFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(180 8 9)\"/>\n      <text x=\"16\" y=\"10.5\" text-anchor=\"middle\" fill=\"white\" font-size=\"4\" font-weight=\"600\" font-family=\"system-ui\">Title</text>\n      <circle cx=\"25\" cy=\"9\" r=\"2\" stroke=\"#FFF\" stroke-width=\"0.8\" fill=\"none\"/>\n      <rect x=\"2\" y=\"16\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#1972F9\" opacity=\".5\"/>\n      <text x=\"6\" y=\"21.5\" fill=\"white\" font-size=\"5\" font-weight=\"600\" font-family=\"system-ui\">Header</text>\n    </svg>"
+    "navIconSvg": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"2\" y=\"4\" width=\"28\" height=\"10\" rx=\"2\" fill=\"#1972F9\"/>\n      <path d=\"M6 9l2-2 2 2\" stroke=\"#FFF\" stroke-width=\"1\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(180 8 9)\"/>\n      <text x=\"16\" y=\"10.5\" text-anchor=\"middle\" fill=\"white\" font-size=\"4\" font-weight=\"600\" font-family=\"system-ui\">Title</text>\n      <circle cx=\"25\" cy=\"9\" r=\"2\" stroke=\"#FFF\" stroke-width=\"0.8\" fill=\"none\"/>\n      <rect x=\"2\" y=\"16\" width=\"28\" height=\"8\" rx=\"2\" fill=\"#1972F9\" opacity=\".5\"/>\n      <text x=\"6\" y=\"21.5\" fill=\"white\" font-size=\"5\" font-weight=\"600\" font-family=\"system-ui\">Header</text>\n    </svg>",
+    "coverImage": "/assets/previews/title-bar-cover.png"
   },
   "overview": {
     "inContextNote": "How the title bar appears in real product screens — Express Send with a back arrow, and KKB with a back arrow, an info icon and the My KKB title block.",
@@ -881,11 +882,15 @@
     "usageGuidelines": [
       {
         "doText": "Use EBTitleBar as the top-level navigation element on every screen. Keep the title short and descriptive.",
-        "dontText": "Nest a title bar inside scrollable content or use it as a section header within a page -- use a section heading component instead."
+        "dontText": "Nest a title bar inside scrollable content or use it as a section header within a page -- use a section heading component instead.",
+        "doImage": "/assets/previews/title-bar-g1-do.png",
+        "dontImage": "/assets/previews/title-bar-g1-dont.png"
       },
       {
         "doText": "Use the title block for high-level section headers like \"My Wallet\" or \"Dashboard\" where the large text reinforces the current context.",
-        "dontText": "Show both trailing icon and leading control simultaneously -- they occupy the same trailing slot. Use one or the other."
+        "dontText": "Show both trailing icon and leading control simultaneously -- they occupy the same trailing slot. Use one or the other.",
+        "doImage": "/assets/previews/title-bar-g2-do.png",
+        "dontImage": "/assets/previews/title-bar-g2-dont.png"
       }
     ],
     "scorecard": [

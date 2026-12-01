@@ -20,7 +20,8 @@
       "text": "All four DS Health traits pass and nothing is open. Three versions on one <code>Variant</code> setting, each a container around a <code>⤷ AssetSlot</code> and optional content, so campaign artwork never ships in the system."
     },
     "navGroup": "Ad Space",
-    "navIconSvg": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"3\" y=\"6\" width=\"26\" height=\"8\" rx=\"1.5\" fill=\"#005CE5\"/>\n      <text x=\"16\" y=\"12\" text-anchor=\"middle\" fill=\"white\" font-size=\"5\" font-weight=\"700\" font-family=\"system-ui\">Ad</text>\n      <rect x=\"3\" y=\"17\" width=\"12\" height=\"9\" rx=\"1.5\" fill=\"#E6E1EF\"/>\n      <rect x=\"17\" y=\"17\" width=\"12\" height=\"9\" rx=\"1.5\" fill=\"#EEF2F9\"/>\n    </svg>"
+    "navIconSvg": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"3\" y=\"6\" width=\"26\" height=\"8\" rx=\"1.5\" fill=\"#005CE5\"/>\n      <text x=\"16\" y=\"12\" text-anchor=\"middle\" fill=\"white\" font-size=\"5\" font-weight=\"700\" font-family=\"system-ui\">Ad</text>\n      <rect x=\"3\" y=\"17\" width=\"12\" height=\"9\" rx=\"1.5\" fill=\"#E6E1EF\"/>\n      <rect x=\"17\" y=\"17\" width=\"12\" height=\"9\" rx=\"1.5\" fill=\"#EEF2F9\"/>\n    </svg>",
+    "coverImage": "/assets/previews/ad-space-cover.png"
   },
   "overview": {
     "inContextNote": "How the ad space appears in a real product screen — a sponsored ad under GCash Exclusives, with its image, a title and a Sponsored by line.",
@@ -1010,15 +1011,21 @@
     "usageGuidelines": [
       {
         "doText": "Pass campaign artwork into ⤷ AssetSlot from the product's own asset pipeline.",
-        "dontText": "Don't add campaign images to the design system library."
+        "dontText": "Don't add campaign images to the design system library.",
+        "doImage": "/assets/previews/ad-space-g1-do.png",
+        "dontImage": "/assets/previews/ad-space-g1-dont.png"
       },
       {
         "doText": "Use Promo inside an Ad Carousel when the rail should read as scrollable.",
-        "dontText": "Don't expect a peek from Banner in a rail; at 320 wide it fills the shell by design."
+        "dontText": "Don't expect a peek from Banner in a rail; at 320 wide it fills the shell by design.",
+        "doImage": "/assets/previews/ad-space-g2-do.png",
+        "dontImage": "/assets/previews/ad-space-g2-dont.png"
       },
       {
         "doText": "Let Receipt carry no text where the surrounding screen already gives context.",
-        "dontText": "Don't force a header onto Receipt by detaching the copy."
+        "dontText": "Don't force a header onto Receipt by detaching the copy.",
+        "doImage": "/assets/previews/ad-space-g3-do.png",
+        "dontImage": "/assets/previews/ad-space-g3-dont.png"
       }
     ],
     "scorecard": [

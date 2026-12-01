@@ -20,7 +20,8 @@
       "text": "<code>Appearance</code> × <code>Theme</code> × <code>Size</code> with three True/False settings in 22 variants; the description and action are slots. Left: the library icons carry a <code>shape_full</code> boolean shape, fixed in the icon library."
     },
     "navGroup": "Toast",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/toast-cover.png"
   },
   "overview": {
     "inContextNote": "How the toast appears in a real product screen — “Scheduled transfer has been removed” over the scheduled-transfer form, as a dark Default toast and as a Destructive one.",
@@ -1867,19 +1868,27 @@
     "usageGuidelines": [
       {
         "doText": "Use Default for confirmations, Destructive for failures, Pending while something is still in flight.",
-        "dontText": "Don’t use Pending as a warning — it has no Error semantics."
+        "dontText": "Don’t use Pending as a warning — it has no Error semantics.",
+        "doImage": "/assets/previews/toast-g1-do.png",
+        "dontImage": "/assets/previews/toast-g1-dont.png"
       },
       {
         "doText": "Keep the title to one line at 312 px; add hasDescription only for the second fact.",
-        "dontText": "Don’t wrap the title — the Size MD title is a single 14 px line."
+        "dontText": "Don’t wrap the title — the Size MD title is a single 14 px line.",
+        "doImage": "/assets/previews/toast-g2-do.png",
+        "dontImage": "/assets/previews/toast-g2-dont.png"
       },
       {
         "doText": "Use hasTrailingAction for one undo or retry; the button is the XSmall size.",
-        "dontText": "Don’t put two actions in a toast — the set builds one Component-Slot."
+        "dontText": "Don’t put two actions in a toast — the set builds one Component-Slot.",
+        "doImage": "/assets/previews/toast-g3-do.png",
+        "dontImage": "/assets/previews/toast-g3-dont.png"
       },
       {
         "doText": "Use SM inside dense sheets; MD everywhere else.",
-        "dontText": "Don’t combine SM with an action or description — the set does not build them."
+        "dontText": "Don’t combine SM with an action or description — the set does not build them.",
+        "doImage": "/assets/previews/toast-g4-do.png",
+        "dontImage": "/assets/previews/toast-g4-dont.png"
       }
     ],
     "scorecard": [

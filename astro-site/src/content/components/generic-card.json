@@ -20,7 +20,8 @@
       "text": "Status × State × IconSize gives 18 variants, with seven booleans and three slots. Closing C1 takes one naming convention for the booleans — <code>has Badge</code> carries a space the others do not."
     },
     "navGroup": "Card",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/generic-card-cover.png"
   },
   "overview": {
     "inContextNote": "How the Generic Card appears in a real product screen — stacked insurance options on Health and Personal Insurance, each with an icon, a subtitle and a price.",
@@ -1212,19 +1213,27 @@
     "usageGuidelines": [
       {
         "doText": "Pick IconSize by list density — XL for a product catalog, XXS for a dense service menu.",
-        "dontText": "Don’t mix icon sizes inside one list."
+        "dontText": "Don’t mix icon sizes inside one list.",
+        "doImage": "/assets/previews/generic-card-g1-do.png",
+        "dontImage": "/assets/previews/generic-card-g1-dont.png"
       },
       {
         "doText": "Keep the Title to one line inside the 180 px content block.",
-        "dontText": "Don’t let the title wrap under the tag — shorten it instead."
+        "dontText": "Don’t let the title wrap under the tag — shorten it instead.",
+        "doImage": "/assets/previews/generic-card-g2-do.png",
+        "dontImage": "/assets/previews/generic-card-g2-dont.png"
       },
       {
         "doText": "Swap Leading-Icon-Slot for the product or service icon at 1:1.",
-        "dontText": "Don’t ship the Placeholder instance to production."
+        "dontText": "Don’t ship the Placeholder instance to production.",
+        "doImage": "/assets/previews/generic-card-g3-do.png",
+        "dontImage": "/assets/previews/generic-card-g3-dont.png"
       },
       {
         "doText": "Use Status Skeleton while the list loads.",
-        "dontText": "Don’t pair Skeleton with Disabled — the set does not build it."
+        "dontText": "Don’t pair Skeleton with Disabled — the set does not build it.",
+        "doImage": "/assets/previews/generic-card-g4-do.png",
+        "dontImage": "/assets/previews/generic-card-g4-dont.png"
       }
     ],
     "scorecard": [

@@ -20,7 +20,8 @@
       "text": "<code>Type</code> (Success, Loading, Error, Neutral) sets the title colour; <code>⤷ IllustrationSlot</code> and <code>⤷ BodySlot</code> take the visual and the body, and three booleans show the body, download and reference number."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/inline-message-cover.png"
   },
   "overview": {
     "inContextNote": "How the inline message appears in real product screens — “We’re doing a few more checks!” on GStocks Global, and “Your Sell Order is being processed” on a Receipt.",
@@ -838,11 +839,15 @@
     "usageGuidelines": [
       {
         "doText": "Use Inline Message as the final surface of a transaction flow — confirm, failure recovery, or pending processing. Include the reference number so users can escalate if needed.",
-        "dontText": "Use it for transient notifications — use Toast instead. Inline Message is persistent and occupies the screen."
+        "dontText": "Use it for transient notifications — use Toast instead. Inline Message is persistent and occupies the screen.",
+        "doImage": "/assets/previews/inline-message-g1-do.png",
+        "dontImage": "/assets/previews/inline-message-g1-dont.png"
       },
       {
         "doText": "Let users tap the download icon to save a PDF receipt or share the reference number. Makes customer support escalations easier.",
-        "dontText": "Include the download affordance on the Loading variant — there's nothing to download until the transaction completes."
+        "dontText": "Include the download affordance on the Loading variant — there's nothing to download until the transaction completes.",
+        "doImage": "/assets/previews/inline-message-g2-do.png",
+        "dontImage": "/assets/previews/inline-message-g2-dont.png"
       }
     ],
     "scorecard": [

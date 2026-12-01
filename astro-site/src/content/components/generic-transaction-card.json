@@ -20,7 +20,8 @@
       "text": "State Default, Pressed, Disabled × Status Default, Read, Skeleton gives 5 built variants, with four booleans and two slots. Closing C6 takes flattening the boolean operation in the trailing icon."
     },
     "navGroup": "Card",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/generic-transaction-card-cover.png"
   },
   "overview": {
     "inContextNote": "How the Generic Transaction Card appears in a real product screen — transaction lists across three screens, with avatars, date chips and amounts.",
@@ -1341,19 +1342,27 @@
     "usageGuidelines": [
       {
         "doText": "Use Status Read once the user has opened the transaction.",
-        "dontText": "Don’t use Read as a disabled look — Disabled is a State value."
+        "dontText": "Don’t use Read as a disabled look — Disabled is a State value.",
+        "doImage": "/assets/previews/generic-transaction-card-g1-do.png",
+        "dontImage": "/assets/previews/generic-transaction-card-g1-dont.png"
       },
       {
         "doText": "Keep the label to one line inside its 172 px column.",
-        "dontText": "Don’t let a long counterparty name push the amount out of its 98 px column."
+        "dontText": "Don’t let a long counterparty name push the amount out of its 98 px column.",
+        "doImage": "/assets/previews/generic-transaction-card-g2-do.png",
+        "dontImage": "/assets/previews/generic-transaction-card-g2-dont.png"
       },
       {
         "doText": "Fill Leading-Slot with an Avatar or a merchant icon that identifies the counterparty.",
-        "dontText": "Don’t put a second text layer or a badge in the slot."
+        "dontText": "Don’t put a second text layer or a badge in the slot.",
+        "doImage": "/assets/previews/generic-transaction-card-g3-do.png",
+        "dontImage": "/assets/previews/generic-transaction-card-g3-dont.png"
       },
       {
         "doText": "Show one Skeleton row per expected transaction while the list loads.",
-        "dontText": "Don’t use Skeleton for a refresh of a single amount."
+        "dontText": "Don’t use Skeleton for a refresh of a single amount.",
+        "doImage": "/assets/previews/generic-transaction-card-g4-do.png",
+        "dontImage": "/assets/previews/generic-transaction-card-g4-dont.png"
       }
     ],
     "scorecard": [

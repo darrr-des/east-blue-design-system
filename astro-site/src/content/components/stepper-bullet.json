@@ -20,7 +20,8 @@
       "text": "<code>Type</code> × <code>Steps</code> × <code>Current</code> × <code>Status</code> in 225 variants replaces three components; step count and position are integers, and the markers are vectors."
     },
     "navGroup": "Stepper",
-    "navIconSvg": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"9\" cy=\"16\" r=\"2.5\" fill=\"#005CE5\"/>\n      <circle cx=\"16\" cy=\"16\" r=\"2.5\" fill=\"#D2E5FF\"/>\n      <circle cx=\"23\" cy=\"16\" r=\"2.5\" fill=\"#D2E5FF\"/>\n    </svg>"
+    "navIconSvg": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"9\" cy=\"16\" r=\"2.5\" fill=\"#005CE5\"/>\n      <circle cx=\"16\" cy=\"16\" r=\"2.5\" fill=\"#D2E5FF\"/>\n      <circle cx=\"23\" cy=\"16\" r=\"2.5\" fill=\"#D2E5FF\"/>\n    </svg>",
+    "coverImage": "/assets/previews/stepper-bullet-cover.png"
   },
   "overview": {
     "inContextNote": "How the stepper appears in real product screens — a 10-step Dash showing “1 of 10” on GBonds Registration, and a Circular ring on the GLoan Application review step.",
@@ -1966,19 +1967,27 @@
     "usageGuidelines": [
       {
         "doText": "Use Bullet for short flows of 3 to 5 steps where position is enough.",
-        "dontText": "Don’t use Bullet above 6 steps — the row of dots stops reading as progress."
+        "dontText": "Don’t use Bullet above 6 steps — the row of dots stops reading as progress.",
+        "doImage": "/assets/previews/stepper-bullet-g1-do.png",
+        "dontImage": "/assets/previews/stepper-bullet-g1-dont.png"
       },
       {
         "doText": "Use Circular when the screen has room for one 45 px marker and the step number matters.",
-        "dontText": "Don’t stack Circular per step; it shows one step at a time."
+        "dontText": "Don’t stack Circular per step; it shows one step at a time.",
+        "doImage": "/assets/previews/stepper-bullet-g2-do.png",
+        "dontImage": "/assets/previews/stepper-bullet-g2-dont.png"
       },
       {
         "doText": "Use Dash when steps can fail — it is the only Type with an Error status.",
-        "dontText": "Don’t use Error on Bullet or Circular; the set does not build it."
+        "dontText": "Don’t use Error on Bullet or Circular; the set does not build it.",
+        "doImage": "/assets/previews/stepper-bullet-g3-do.png",
+        "dontImage": "/assets/previews/stepper-bullet-g3-dont.png"
       },
       {
         "doText": "Keep Current between 1 and Steps; Completed sets it to Steps.",
-        "dontText": "Don’t pass Current 0 outside the Circular Upcoming state."
+        "dontText": "Don’t pass Current 0 outside the Circular Upcoming state.",
+        "doImage": "/assets/previews/stepper-bullet-g4-do.png",
+        "dontImage": "/assets/previews/stepper-bullet-g4-dont.png"
       }
     ],
     "scorecard": [

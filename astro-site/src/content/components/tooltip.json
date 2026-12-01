@@ -20,7 +20,8 @@
       "text": "<code>Text</code> × <code>Placement</code> × <code>Appearance</code> in 24 variants; <code>Header</code> and <code>Description</code> are text properties, and four booleans show the arrow, asset, close and action slots."
     },
     "navGroup": "Tooltip",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/tooltip-cover.png"
   },
   "overview": {
     "inContextNote": "How the tooltip appears in real product screens — “Tap here for high interest savings with UNObank!” pointing at Save, and “Commuting to work?” pointing at GInsure on the GCash home.",
@@ -1138,20 +1139,28 @@
     ],
     "usageGuidelines": [
       {
-        "doText": "Point Placement at the anchor and keep the 336 px container inside the safe area.",
-        "dontText": "Don’t let the pointer sit over the anchor’s edge — move the tooltip, not the pointer."
+        "doText": "Anchor the component with its 336px container inside the safe area, at least 12px from its edges.",
+        "dontText": "Don’t let the pointer sit over the anchor’s edge — move the tooltip, not the pointer.",
+        "doImage": "/assets/previews/tooltip-g1-do.png",
+        "dontImage": "/assets/previews/tooltip-g1-dont.png"
       },
       {
         "doText": "Use Translucent over imagery and dimmed walkthrough backdrops.",
-        "dontText": "Don’t use Translucent on a plain white screen; Opaque is the default there."
+        "dontText": "Don’t use Translucent on a plain white screen; Opaque is the default there.",
+        "doImage": "/assets/previews/tooltip-g2-do.png",
+        "dontImage": "/assets/previews/tooltip-g2-dont.png"
       },
       {
         "doText": "Use Text Both for walkthrough steps, Header alone for a one-line hint.",
-        "dontText": "Don’t exceed one line in the header; the description is the place for detail."
+        "dontText": "Don’t exceed one line in the header; the description is the place for detail.",
+        "doImage": "/assets/previews/tooltip-g3-do.png",
+        "dontImage": "/assets/previews/tooltip-g3-dont.png"
       },
       {
         "doText": "Fill ⤷ ActionSlot with the Next step of a walkthrough.",
-        "dontText": "Don’t put a destructive action in the slot."
+        "dontText": "Don’t put a destructive action in the slot.",
+        "doImage": "/assets/previews/tooltip-g4-do.png",
+        "dontImage": "/assets/previews/tooltip-g4-dont.png"
       }
     ],
     "scorecard": [
