@@ -20,7 +20,8 @@
       "text": "TitleAlignment × FooterOrientation × hasSupportingText × hasDescription gives 8 variants, with seven booleans and two slots. Closing C6 takes flattening the shape_full boolean operation in the Close icon."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/bottom-sheet-cover.png"
   },
   "overview": {
     "inContextNote": "How the Bottom Sheet appears in a real product screen — rising over a dimmed screen with a titled list of choices and a close action.",
@@ -1275,19 +1276,27 @@
     "usageGuidelines": [
       {
         "doText": "Use Left for sheets with a leading icon or a close button; Center for short confirmations.",
-        "dontText": "Don’t use Center with supporting text — the set does not build it."
+        "dontText": "Don’t use Center with supporting text — the set does not build it.",
+        "doImage": "/assets/previews/bottom-sheet-g1-do.png",
+        "dontImage": "/assets/previews/bottom-sheet-g1-dont.png"
       },
       {
         "doText": "Use hasSupportingText for one line under the title; hasDescription for a body paragraph.",
-        "dontText": "Don’t turn both on in one sheet — the set builds one or the other."
+        "dontText": "Don’t turn both on in one sheet — the set builds one or the other.",
+        "doImage": "/assets/previews/bottom-sheet-g2-do.png",
+        "dontImage": "/assets/previews/bottom-sheet-g2-dont.png"
       },
       {
         "doText": "Use Horizontal footers for equal-weight choices; Vertical when one action leads.",
-        "dontText": "Don’t put two primary buttons in the footer."
+        "dontText": "Don’t put two primary buttons in the footer.",
+        "doImage": "/assets/previews/bottom-sheet-g3-do.png",
+        "dontImage": "/assets/previews/bottom-sheet-g3-dont.png"
       },
       {
         "doText": "Put scrolling content inside Content-Slot only.",
-        "dontText": "Don’t let the header or footer scroll away."
+        "dontText": "Don’t let the header or footer scroll away.",
+        "doImage": "/assets/previews/bottom-sheet-g4-do.png",
+        "dontImage": "/assets/previews/bottom-sheet-g4-dont.png"
       }
     ],
     "scorecard": [

@@ -20,13 +20,14 @@
       "text": "The schema is clean: three orthogonal axes, a complete 24-variant matrix. But <code>Type=Default</code> reads “Select Option” where both peso Types read “Select Value”, and a <code>#label</code> node and a raster flag ship in 24 variants drawing in none."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/test-select-cover.png"
   },
   "overview": {
-    "inContextNote": "A single-choice field inside a form: the trigger sits under its section label, and the menu opens over the content below it. Sketched — no screenshot of a shipping screen was read in this pass.",
-    "inContextHtml": "<div class=\"ctx-placeholder\"><svg width=\"240\" height=\"150\" viewBox=\"0 0 240 150\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-hidden=\"true\"><rect x=\"0.5\" y=\"0.5\" width=\"239\" height=\"149\" rx=\"10\" fill=\"#F6F9FD\" stroke=\"#E5EBF4\"/><rect x=\"20\" y=\"18\" width=\"70\" height=\"8\" rx=\"4\" fill=\"#C2CFE5\"/><rect x=\"20\" y=\"38\" width=\"200\" height=\"30\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#005CE5\"/><rect x=\"32\" y=\"49\" width=\"74\" height=\"8\" rx=\"4\" fill=\"#90A8D0\"/><path d=\"M200 56l6-6 6 6\" stroke=\"#005CE5\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"20\" y=\"72\" width=\"200\" height=\"60\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#E5EBF4\"/><rect x=\"32\" y=\"84\" width=\"60\" height=\"8\" rx=\"4\" fill=\"#005CE5\"/><rect x=\"20\" y=\"100\" width=\"200\" height=\"1\" fill=\"#E5EBF4\"/><rect x=\"32\" y=\"110\" width=\"60\" height=\"8\" rx=\"4\" fill=\"#0A2757\"/></svg></div>",
+    "inContextNote": "A single-choice field inside a form: the trigger sits under its section label, and the menu opens over the content below it — three address drop-downs on the GCash Register screen, with the Province menu open over City and Barangay.",
+    "inContextHtml": "<img class=\"ctx-img\" src=\"/assets/previews/test-select-in-context.png\" alt=\"Select on two GCash Register screens: a Current Address form with collapsed Province, City and Barangay drop-downs above Zip Code, and the same form with the Province menu expanded over City and Barangay, listing Abra, Agusan del Norte, Agusan del Sur, Aklan and Antique\" >",
     "inContextImage": "",
-    "inContextAlt": "A form section with a Select trigger in its expanded state, the option menu open beneath it and the first option marked as chosen.",
+    "inContextAlt": "",
     "livePreviewHtml": "<div class=\"demo-layout\"><div class=\"demo-preview\" id=\"tsel-demo-preview\"><div class=\"eb-preview eb-preview-tsel eb-preview-tsel--default eb-preview-tsel--default\"><span class=\"eb-preview-tsel__field\"><span class=\"eb-preview-tsel__text\"><span class=\"eb-preview-tsel__value\">Select Option</span></span><span class=\"eb-preview-tsel__chev\"><svg viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\"><path d=\"M9 13L16 20L23 13\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></span></span></div></div><div class=\"demo-figma-panel\"><div class=\"demo-panel-section\"><div class=\"demo-panel-heading\">Properties</div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">Type</span><select class=\"demo-panel-select\" id=\"tsel-ctrl-type\" onchange=\"_tselUpdate()\"><option value=\"default\" selected>Default</option><option value=\"pesovector\">PesoSignVector</option><option value=\"pesotext\">PesoSignText</option></select></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">State</span><select class=\"demo-panel-select\" id=\"tsel-ctrl-state\" onchange=\"_tselUpdate()\"><option value=\"default\" selected>Default</option><option value=\"expanded\">Expanded</option><option value=\"error\">Error</option><option value=\"disabled\">Disabled</option></select></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">isFilled</span><label class=\"demo-panel-toggle\"><input type=\"checkbox\" id=\"tsel-ctrl-isfilled\" onchange=\"this.parentElement.classList.toggle('is-on', this.checked); _tselUpdate()\"><span class=\"demo-panel-toggle__track\"><span class=\"demo-panel-toggle__thumb\"></span></span></label></div></div></div></div>",
     "traits": [
       {
@@ -966,11 +967,15 @@
     "usageGuidelines": [
       {
         "doText": "Use Select when the options are a known, fixed list the user picks one of.",
-        "dontText": "Do not use it for free text with suggestions — that is a search field, and the menu here does not filter."
+        "dontText": "Do not use it for free text with suggestions — that is a search field, and the menu here does not filter.",
+        "doImage": "/assets/previews/test-select-g1-do.png",
+        "dontImage": "/assets/previews/test-select-g1-dont.png"
       },
       {
         "doText": "Pick one peso Type per product surface and stay with it.",
-        "dontText": "Do not mix PesoSignVector and PesoSignText on the same screen; the mark is a different shape and the difference is visible."
+        "dontText": "Do not mix PesoSignVector and PesoSignText on the same screen; the mark is a different shape and the difference is visible.",
+        "doImage": "/assets/previews/test-select-g2-do.png",
+        "dontImage": "/assets/previews/test-select-g2-dont.png"
       },
       {
         "doText": "Pass the options in through the menu slot.",

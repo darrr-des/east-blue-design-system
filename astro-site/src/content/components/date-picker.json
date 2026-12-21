@@ -20,7 +20,8 @@
       "text": "Composes <code>Dropdown - Generic</code> rather than redrawing a form field, on a complete <code>State</code> × <code>isFilled</code> grid. All four traits pass and C1–C6 are Ready; the details still open sit in the Dropdown instance it is built from."
     },
     "navGroup": "Date Picker",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/date-picker-cover.png"
   },
   "overview": {
     "inContextNote": "How the Date Picker appears in a real product screen — the From and To fields of a Request Transactions date range, under a Select for the range itself.",
@@ -698,15 +699,21 @@
     "usageGuidelines": [
       {
         "doText": "Present the platform's date picker inside this field's styling.",
-        "dontText": "Don't rebuild the calendar from the Figma grid — locale and accessibility come free from the platform."
+        "dontText": "Don't rebuild the calendar from the Figma grid — locale and accessibility come free from the platform.",
+        "doImage": "/assets/previews/date-picker-g1-do.png",
+        "dontImage": "/assets/previews/date-picker-g1-dont.png"
       },
       {
         "doText": "Let isFilled follow from whether a date is selected.",
-        "dontText": "Don't expose isFilled as something a developer sets by hand."
+        "dontText": "Don't expose isFilled as something a developer sets by hand.",
+        "doImage": "/assets/previews/date-picker-g2-do.png",
+        "dontImage": "/assets/previews/date-picker-g2-dont.png"
       },
       {
         "doText": "Use Error with a message that says what to do.",
-        "dontText": "Don't turn the border red without subtext explaining why."
+        "dontText": "Don't turn the border red without subtext explaining why.",
+        "doImage": "/assets/previews/date-picker-g3-do.png",
+        "dontImage": "/assets/previews/date-picker-g3-dont.png"
       }
     ],
     "scorecard": [

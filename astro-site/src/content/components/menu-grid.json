@@ -20,7 +20,8 @@
       "text": "4 <code>Column</code> × 5 <code>Row</code> = 20 variants, all built, each a flat grid of <a href=\"/components/service-item\">Service Item</a> instances. Interaction states belong to that child, not to this container. All four traits pass."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/menu-grid-cover.png"
   },
   "overview": {
     "inContextNote": "How the Menu Grid appears in a real product screen — a Column=4, Row=2 grid of service shortcuts on the GCash dashboard, under the balance card.",
@@ -648,11 +649,15 @@
     "usageGuidelines": [
       {
         "doText": "Use Column 4 for the home services grid; 5 for dense category pages.",
-        "dontText": "Don’t use Column 5 with long labels — the 64 px tile truncates them."
+        "dontText": "Don’t use Column 5 with long labels — the 64 px tile truncates them.",
+        "doImage": "/assets/previews/menu-grid-g1-do.png",
+        "dontImage": "/assets/previews/menu-grid-g1-dont.png"
       },
       {
         "doText": "Use Column 2 for two-word services; it switches the tile to Horizontal.",
-        "dontText": "Don’t mix column counts in one section."
+        "dontText": "Don’t mix column counts in one section.",
+        "doImage": "/assets/previews/menu-grid-g2-do.png",
+        "dontImage": "/assets/previews/menu-grid-g2-dont.png"
       }
     ],
     "scorecard": [

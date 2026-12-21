@@ -20,7 +20,8 @@
       "text": "Date, amount and a <code>⤷ AmountRowSlot</code> of <code>Table Amount Cell</code>s, with <code>State</code> (Default, Disabled). Every colour is bound, and every peso is a text <code>₱</code>."
     },
     "navGroup": "Table",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/table-scheduling-cover.png"
   },
   "overview": {
     "inContextNote": "How the table scheduling row appears in a real product screen — a payment schedule listing due dates with the amount due and its breakdown.",
@@ -1336,19 +1337,27 @@
     "usageGuidelines": [
       {
         "doText": "Put the scheduled total on the primary line and only its parts in the breakdown cells.",
-        "dontText": "Don't repeat the total as one of the cells — the primary line already states it, and a reader will add it twice."
+        "dontText": "Don't repeat the total as one of the cells — the primary line already states it, and a reader will add it twice.",
+        "doImage": "/assets/previews/table-scheduling-g1-do.png",
+        "dontImage": "/assets/previews/table-scheduling-g1-dont.png"
       },
       {
         "doText": "Keep the breakdown to two Table Amount Cells per line.",
-        "dontText": "Don't add a third: the ⤷ AmountRowSlot is 201px with 16 of right padding and each cell is 72, so a third wraps to a second line and the row grows past 90."
+        "dontText": "Don't add a third: the ⤷ AmountRowSlot is 201px with 16 of right padding and each cell is 72, so a third wraps to a second line and the row grows past 90.",
+        "doImage": "/assets/previews/table-scheduling-g2-do.png",
+        "dontImage": "/assets/previews/table-scheduling-g2-dont.png"
       },
       {
         "doText": "Pass a date and a decimal, and let the platform format both.",
-        "dontText": "Don't ship MM / DD / YYYY or a hardcoded peso — those are Figma placeholders for layout, not the format a reader should see."
+        "dontText": "Don't ship MM / DD / YYYY or a hardcoded peso — those are Figma placeholders for layout, not the format a reader should see.",
+        "doImage": "/assets/previews/table-scheduling-g3-do.png",
+        "dontImage": "/assets/previews/table-scheduling-g3-dont.png"
       },
       {
         "doText": "Use Disabled for a schedule that no longer applies — already paid, or cancelled.",
-        "dontText": "Don't use it to mean read-only. Every row is display-only; Disabled is about the schedule, not the interaction."
+        "dontText": "Don't use it to mean read-only. Every row is display-only; Disabled is about the schedule, not the interaction.",
+        "doImage": "/assets/previews/table-scheduling-g4-do.png",
+        "dontImage": "/assets/previews/table-scheduling-g4-dont.png"
       }
     ],
     "scorecard": [

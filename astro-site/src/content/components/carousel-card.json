@@ -20,7 +20,8 @@
       "text": "Variant Default, With Icon, Discount × isLoading × isPressed gives 8 variants, with a hasViolator boolean, three slots and three text properties. Every criterion is ready; nothing outstanding."
     },
     "navGroup": "Carousel",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/carousel-card-cover.png"
   },
   "overview": {
     "inContextNote": "How the Carousel Card appears in a real product screen — a scrolling row of Featured Products, each with a banner image, a New violator and a price.",
@@ -1617,19 +1618,27 @@
     "usageGuidelines": [
       {
         "doText": "Use <code>Discount</code> when the price is the point — a voucher, a deal, a promo tile.",
-        "dontText": "Don't use it for editorial cards. Its title is smaller so two lines of label fit, which makes headlines read as body text."
+        "dontText": "Don't use it for editorial cards. Its title is smaller so two lines of label fit, which makes headlines read as body text.",
+        "doImage": "/assets/previews/carousel-card-g1-do.png",
+        "dontImage": "/assets/previews/carousel-card-g1-dont.png"
       },
       {
         "doText": "Put campaign artwork in the <code>Banner</code> slot from the product's own asset pipeline.",
-        "dontText": "Don't add campaign images to the design system library — the slot exists so they never have to be."
+        "dontText": "Don't add campaign images to the design system library — the slot exists so they never have to be.",
+        "doImage": "/assets/previews/carousel-card-g2-do.png",
+        "dontImage": "/assets/previews/carousel-card-g2-dont.png"
       },
       {
         "doText": "Let the card size to its own text. Title and description both wrap.",
-        "dontText": "Don't pin a height. All three versions hug their content, and a fixed height clips a longer title."
+        "dontText": "Don't pin a height. All three versions hug their content, and a fixed height clips a longer title.",
+        "doImage": "/assets/previews/carousel-card-g3-do.png",
+        "dontImage": "/assets/previews/carousel-card-g3-dont.png"
       },
       {
         "doText": "Turn <code>hasViolator</code> off when there is nothing to flag.",
-        "dontText": "Don't repurpose the violator for a price or a discount — that is what <code>Amount</code> is for."
+        "dontText": "Don't repurpose the violator for a price or a discount — that is what <code>Amount</code> is for.",
+        "doImage": "/assets/previews/carousel-card-g4-do.png",
+        "dontImage": "/assets/previews/carousel-card-g4-dont.png"
       }
     ],
     "scorecard": [

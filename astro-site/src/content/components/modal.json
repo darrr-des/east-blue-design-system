@@ -20,7 +20,8 @@
       "text": "An optional <code>⤷ IconSlot</code>, <code>#title</code>, <code>#description</code> and a <code>⤷ ActionSlot</code> of <code>Button_New</code>, with <code>ActionOrientation</code> (Vertical, Horizontal), <code>hasIcon</code> and <code>hasDescription</code>. Every colour is bound."
     },
     "navGroup": "Modal",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/modal-cover.png"
   },
   "overview": {
     "inContextNote": "How the modal appears in real product screens — onboarding and error prompts with an illustration, a title, a message and stacked actions.",
@@ -913,19 +914,27 @@
     "usageGuidelines": [
       {
         "doText": "Use vertical actions when both labels are long or the secondary action matters.",
-        "dontText": "Don't use horizontal actions with labels that will truncate at 132px."
+        "dontText": "Don't use horizontal actions with labels that will truncate at 132px.",
+        "doImage": "/assets/previews/modal-g1-do.png",
+        "dontImage": "/assets/previews/modal-g1-dont.png"
       },
       {
         "doText": "Switch hasIcon off when there is no illustration to show.",
-        "dontText": "Don't leave the slot on and empty — it reserves 108px of nothing."
+        "dontText": "Don't leave the slot on and empty — it reserves 108px of nothing.",
+        "doImage": "/assets/previews/modal-g2-do.png",
+        "dontImage": "/assets/previews/modal-g2-dont.png"
       },
       {
         "doText": "Pair the modal with Overlay for the scrim.",
-        "dontText": "Don't build a scrim into the card — this component is the card only."
+        "dontText": "Don't build a scrim into the card — this component is the card only.",
+        "doImage": "/assets/previews/modal-g3-do.png",
+        "dontImage": "/assets/previews/modal-g3-dont.png"
       },
       {
         "doText": "Use Modal - Transaction Receipt for receipts.",
-        "dontText": "Don't rebuild a receipt inside this component; that split is what the restructure was for."
+        "dontText": "Don't rebuild a receipt inside this component; that split is what the restructure was for.",
+        "doImage": "/assets/previews/modal-g4-do.png",
+        "dontImage": "/assets/previews/modal-g4-dont.png"
       }
     ],
     "scorecard": [

@@ -20,7 +20,8 @@
       "text": "<code>⤷ ColumnSlot</code> holds <code>Table Cell</code> in the Header and <code>Table Amount Cell</code> in Content, with <code>Role</code>, <code>State</code> and a <code>Label</code> line. Every colour is bound, and every peso is a text <code>₱</code>."
     },
     "navGroup": "Table",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/table-transaction-cover.png"
   },
   "overview": {
     "inContextNote": "How the table transaction row appears in a real product screen — an Account Limits table comparing wallet size and transaction limits across account levels.",
@@ -1118,19 +1119,27 @@
     "usageGuidelines": [
       {
         "doText": "Use one Header row at the top, naming the columns beneath it.",
-        "dontText": "Don't repeat it between groups — the header's cells carry column labels, not group titles."
+        "dontText": "Don't repeat it between groups — the header's cells carry column labels, not group titles.",
+        "doImage": "/assets/previews/table-transaction-g1-do.png",
+        "dontImage": "/assets/previews/table-transaction-g1-dont.png"
       },
       {
         "doText": "Put the row's subject in Label and only figures in the cells.",
-        "dontText": "Don't reach for hasLabel on a Header row — that variant has no #label layer, so nothing happens."
+        "dontText": "Don't reach for hasLabel on a Header row — that variant has no #label layer, so nothing happens.",
+        "doImage": "/assets/previews/table-transaction-g2-do.png",
+        "dontImage": "/assets/previews/table-transaction-g2-dont.png"
       },
       {
         "doText": "Give every row in one table the same number of cells.",
-        "dontText": "Don't mix 3 in the header and 4 below: the ⤷ ColumnSlot divides its 312px evenly, so the two rows land on 104px and 78px columns and nothing lines up."
+        "dontText": "Don't mix 3 in the header and 4 below: the ⤷ ColumnSlot divides its 312px evenly, so the two rows land on 104px and 78px columns and nothing lines up.",
+        "doImage": "/assets/previews/table-transaction-g3-do.png",
+        "dontImage": "/assets/previews/table-transaction-g3-dont.png"
       },
       {
         "doText": "Let the platform format each amount and its currency symbol.",
-        "dontText": "Don't ship ₱ as literal text beside a preformatted number — the glyph is a slot so it can follow the locale."
+        "dontText": "Don't ship ₱ as literal text beside a preformatted number — the glyph is a slot so it can follow the locale.",
+        "doImage": "/assets/previews/table-transaction-g4-do.png",
+        "dontImage": "/assets/previews/table-transaction-g4-dont.png"
       }
     ],
     "scorecard": [

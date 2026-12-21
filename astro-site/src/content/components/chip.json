@@ -20,7 +20,8 @@
       "text": "One 24-variant set on node <code>5595:39596</code>: <code>hasValue</code> × <code>State</code> × <code>hasLeadingIcon</code> × <code>hasTrailingIcon</code>, with a real <code>Dropdown-Slot</code> and swappable leading and trailing icons. Closing it needs the scorecard and Property Mapping re-read against this set."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/chip-cover.png"
   },
   "overview": {
     "inContextNote": "How the Chip appears in a real product screen — as filter rows on two screens: transaction-history filters, and GInsure policy categories with leading icons and counts.",
@@ -1223,15 +1224,21 @@
     "usageGuidelines": [
       {
         "doText": "Use style=filled for applied/active filters, style=light for inactive filters and dropdown triggers, style=outline when the surface beneath is already light gray.",
-        "dontText": "Mix filled and light chips in the same filter row without intent — it signals \"one filter is selected,\" so using both styles for unrelated reasons misleads the user."
+        "dontText": "Mix filled and light chips in the same filter row without intent — it signals \"one filter is selected,\" so using both styles for unrelated reasons misleads the user.",
+        "doImage": "/assets/previews/chip-g1-do.png",
+        "dontImage": "/assets/previews/chip-g1-dont.png"
       },
       {
         "doText": "Pair the close affordance with applied filters so users can remove them with a single tap.",
-        "dontText": "Add a close icon to dropdown-trigger chips — the chevron already indicates the tap behavior; a close icon implies removal instead of picking."
+        "dontText": "Add a close icon to dropdown-trigger chips — the chevron already indicates the tap behavior; a close icon implies removal instead of picking.",
+        "doImage": "/assets/previews/chip-g2-do.png",
+        "dontImage": "/assets/previews/chip-g2-dont.png"
       },
       {
         "doText": "Keep the chip label to one or two words. Use selectedValue to show the picked option separately.",
-        "dontText": "Stretch chips to fill width — they're meant to fit their content. If a control needs full width, use a Button or Select Field instead."
+        "dontText": "Stretch chips to fill width — they're meant to fit their content. If a control needs full width, use a Button or Select Field instead.",
+        "doImage": "/assets/previews/chip-g3-do.png",
+        "dontImage": "/assets/previews/chip-g3-dont.png"
       }
     ],
     "scorecard": [

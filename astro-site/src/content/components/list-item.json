@@ -20,7 +20,8 @@
       "text": "Holds at three variants: <code>ListLevel</code> 1–3 indents 0, 16 then 32, with <code>hasLeading</code> and <code>hasTrailing</code> as booleans. The marker is a <a href=\"/components/list-item-asset\">List Item - Asset</a> instance. All four traits pass."
     },
     "navGroup": "List",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/list-item-cover.png"
   },
   "overview": {
     "inContextNote": "How the List Item appears in a real product screen — numbered level-1 steps with indented level-2 bullets under each, on a GCrypto how-to.",
@@ -1139,19 +1140,27 @@
     "usageGuidelines": [
       {
         "doText": "Let the row fill the width its list gives it.",
-        "dontText": "Don't set a fixed width on the row — the label is built to absorb the space."
+        "dontText": "Don't set a fixed width on the row — the label is built to absorb the space.",
+        "doImage": "/assets/previews/list-item-g1-do.png",
+        "dontImage": "/assets/previews/list-item-g1-dont.png"
       },
       {
         "doText": "Use ListLevel for depth and keep the marker the same throughout.",
-        "dontText": "Don't mix markers within one list — widths differ from 9 to 16 and the labels stop aligning."
+        "dontText": "Don't mix markers within one list — widths differ from 9 to 16 and the labels stop aligning.",
+        "doImage": "/assets/previews/list-item-g2-do.png",
+        "dontImage": "/assets/previews/list-item-g2-dont.png"
       },
       {
         "doText": "Turn on hasTrailing only when there is something to put in the slot.",
-        "dontText": "Don't leave an empty trailing slot switched on; it reserves 16px for nothing."
+        "dontText": "Don't leave an empty trailing slot switched on; it reserves 16px for nothing.",
+        "doImage": "/assets/previews/list-item-g3-do.png",
+        "dontImage": "/assets/previews/list-item-g3-dont.png"
       },
       {
         "doText": "Keep the gap between rows on the auto-layout frame that stacks them.",
-        "dontText": "Don't add vertical padding inside the row; it will double up with the list's spacing."
+        "dontText": "Don't add vertical padding inside the row; it will double up with the list's spacing.",
+        "doImage": "/assets/previews/list-item-g4-do.png",
+        "dontImage": "/assets/previews/list-item-g4-dont.png"
       }
     ],
     "scorecard": [

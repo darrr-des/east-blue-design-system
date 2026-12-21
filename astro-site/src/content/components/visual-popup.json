@@ -20,7 +20,8 @@
       "text": "<code>Layout</code> (Centered, Surface), four <code>has…</code> booleans and three slots replace the old <code>Type</code>. Each text layer has its own name, and auto-layout carries the spacing."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/visual-popup-cover.png"
   },
   "overview": {
     "inContextNote": "How the visual popup appears in real product screens — a Surface tutorial, “QR Code and Barcode Tutorial — Cash In!”, and a Centered promo, “Protect What Matters Most”.",
@@ -1003,19 +1004,27 @@
     "usageGuidelines": [
       {
         "doText": "Use Centered for an image-led announcement or promo, with the artwork in the Image slot.",
-        "dontText": "Don’t use Centered for step-by-step tutorials — Surface carries the preamble and room for a carousel."
+        "dontText": "Don’t use Centered for step-by-step tutorials — Surface carries the preamble and room for a carousel.",
+        "doImage": "/assets/previews/visual-popup-g1-do.png",
+        "dontImage": "/assets/previews/visual-popup-g1-dont.png"
       },
       {
         "doText": "Use Surface for tutorials and guided content, with the step name in the preamble.",
-        "dontText": "Don’t stretch Surface into a long article; link out instead."
+        "dontText": "Don’t stretch Surface into a long article; link out instead.",
+        "doImage": "/assets/previews/visual-popup-g2-do.png",
+        "dontImage": "/assets/previews/visual-popup-g2-dont.png"
       },
       {
         "doText": "Keep one clear action in the Action slot, with Close for dismissal.",
-        "dontText": "Don’t stack competing primary buttons in the Action slot."
+        "dontText": "Don’t stack competing primary buttons in the Action slot.",
+        "doImage": "/assets/previews/visual-popup-g3-do.png",
+        "dontImage": "/assets/previews/visual-popup-g3-dont.png"
       },
       {
         "doText": "Show the close button whenever the popup can be dismissed without acting.",
-        "dontText": "Don’t hide the close button on a promo — the user must always have a way out."
+        "dontText": "Don’t hide the close button on a promo — the user must always have a way out.",
+        "doImage": "/assets/previews/visual-popup-g4-do.png",
+        "dontImage": "/assets/previews/visual-popup-g4-dont.png"
       }
     ],
     "scorecard": [

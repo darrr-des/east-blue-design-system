@@ -20,7 +20,8 @@
       "text": "<code>Type</code> × <code>hasDescription</code> × <code>hasTextLink</code> make 16 variants, and <code>hasTrailingElement</code> shows the Badge, icon or slot beside the value. The copy is set in the text layers."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/inline-text-cover.png"
   },
   "overview": {
     "inContextNote": "How inline text appears in a real product screen — the Loan Amount, Interest Amount, Processing Fee and Total Amount Due rows of a 12-month payment plan.",
@@ -1529,19 +1530,27 @@
     "usageGuidelines": [
       {
         "doText": "Use Copy Icon for references and IDs the user needs to paste elsewhere.",
-        "dontText": "Don’t put Copy Icon on an amount or a date."
+        "dontText": "Don’t put Copy Icon on an amount or a date.",
+        "doImage": "/assets/previews/inline-text-g1-do.png",
+        "dontImage": "/assets/previews/inline-text-g1-dont.png"
       },
       {
         "doText": "Use Badge when the value is a status, and keep the badge text to one word.",
-        "dontText": "Don’t use Badge to restyle a plain value."
+        "dontText": "Don’t use Badge to restyle a plain value.",
+        "doImage": "/assets/previews/inline-text-g2-do.png",
+        "dontImage": "/assets/previews/inline-text-g2-dont.png"
       },
       {
         "doText": "Keep the Label to one line — it shares the 368 px row with the value.",
-        "dontText": "Don’t wrap the label; move the detail into Description."
+        "dontText": "Don’t wrap the label; move the detail into Description.",
+        "doImage": "/assets/previews/inline-text-g3-do.png",
+        "dontImage": "/assets/previews/inline-text-g3-dont.png"
       },
       {
         "doText": "Put a DS icon in the Slot at 24 × 24.",
-        "dontText": "Don’t place text or a second value in the Slot."
+        "dontText": "Don’t place text or a second value in the Slot.",
+        "doImage": "/assets/previews/inline-text-g4-do.png",
+        "dontImage": "/assets/previews/inline-text-g4-dont.png"
       }
     ],
     "scorecard": [

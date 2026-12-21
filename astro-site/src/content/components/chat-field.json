@@ -20,7 +20,8 @@
       "text": "A composed row on node <code>5536:31209</code>: <code>leadingAction</code> and <code>trailingAction</code> are real Slots holding library icon instances around an <code>Input Field</code>, on an <code>isActive</code> × <code>hasValue</code> schema. Closing it needs C1–C6 re-rated against this build."
     },
     "navGroup": "Chat",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/chat-field-cover.png"
   },
   "overview": {
     "inContextNote": "How the Chat Composer appears in a real product screen — pinned to the bottom of a group chat, below a Let’s begin card offering KKB and Send gift.",
@@ -563,11 +564,15 @@
     "usageGuidelines": [
       {
         "doText": "Dock the composer to the bottom of the chat scroll view with the keyboard inset, and let the field auto-grow within lineLimit(1...5) / maxLines = 5.",
-        "dontText": "Use Chat Field for single-line structured inputs (name, phone, amount). Use Input Field or the typed form-element sibling instead."
+        "dontText": "Use Chat Field for single-line structured inputs (name, phone, amount). Use Input Field or the typed form-element sibling instead.",
+        "doImage": "/assets/previews/chat-field-g1-do.png",
+        "dontImage": "/assets/previews/chat-field-g1-dont.png"
       },
       {
         "doText": "Dim the trailing send icon when the field is empty. Reflects system chat conventions (iMessage, WhatsApp, Messenger) and prevents empty-send.",
-        "dontText": "Swap the plus icon for unrelated actions (navigation, close). Leading slot is reserved for content-entry affordances: attach, camera, mic, emoji."
+        "dontText": "Swap the plus icon for unrelated actions (navigation, close). Leading slot is reserved for content-entry affordances: attach, camera, mic, emoji.",
+        "doImage": "/assets/previews/chat-field-g2-do.png",
+        "dontImage": "/assets/previews/chat-field-g2-dont.png"
       }
     ],
     "scorecard": [

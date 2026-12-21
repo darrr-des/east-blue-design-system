@@ -20,7 +20,8 @@
       "text": "<code>Table Row</code> composes <code>Table Label</code> and <code>Table Cell</code> through <code>⤷ ColumnSlot</code>, with <code>Role</code> (Header, Content), <code>State</code> (Default, Disabled) and <code>hasBorder</code>. Display only; every colour is bound."
     },
     "navGroup": "Table",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/table-cover.png"
   },
   "overview": {
     "inContextNote": "How the table row appears in a real product screen — a verification feature table comparing Basic and Fully Verified accounts.",
@@ -1104,19 +1105,27 @@
     "usageGuidelines": [
       {
         "doText": "Give every row in one table the same number of Table Cell instances.",
-        "dontText": "Don't put 3 cells in the Header and 4 in the rows beneath it — the ⤷ ColumnSlot divides its 176px evenly and nothing aligns the two."
+        "dontText": "Don't put 3 cells in the Header and 4 in the rows beneath it — the ⤷ ColumnSlot divides its 176px evenly and nothing aligns the two.",
+        "doImage": "/assets/previews/table-g1-do.png",
+        "dontImage": "/assets/previews/table-g1-dont.png"
       },
       {
         "doText": "Use Role=Header once, at the top of the table.",
-        "dontText": "Don't reach for Header mid-table to emphasise a row — it reads as a second table starting."
+        "dontText": "Don't reach for Header mid-table to emphasise a row — it reads as a second table starting.",
+        "doImage": "/assets/previews/table-g2-do.png",
+        "dontImage": "/assets/previews/table-g2-dont.png"
       },
       {
         "doText": "Put the row's subject in Table Label and its data in the cells.",
-        "dontText": "Don't fold a fourth data point into the label to save a column — the label is 120px and fixed."
+        "dontText": "Don't fold a fourth data point into the label to save a column — the label is 120px and fixed.",
+        "doImage": "/assets/previews/table-g3-do.png",
+        "dontImage": "/assets/previews/table-g3-dont.png"
       },
       {
         "doText": "Use Inline Text when a row carries a single value.",
-        "dontText": "Don't use Table Row for a two-column label/value list — three cells share 176px, so each gets about 59px."
+        "dontText": "Don't use Table Row for a two-column label/value list — three cells share 176px, so each gets about 59px.",
+        "doImage": "/assets/previews/table-g4-do.png",
+        "dontImage": "/assets/previews/table-g4-dont.png"
       }
     ],
     "scorecard": [

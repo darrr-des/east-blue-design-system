@@ -20,11 +20,12 @@
       "text": "TrailingContent CTA, Counter × State × Density gives 16 variants, with six booleans, two text properties and three slots. Closing C1 takes one structure for the Loading variants; C3 one Description colour across both trailing types."
     },
     "navGroup": "Action List",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/action-list-cover.png"
   },
   "overview": {
-    "inContextNote": "How the Action Row appears in a real product screen — stacked settings rows on Data and Personalization and on a card screen, with toggles, a badge and chevrons.",
-    "inContextHtml": "<img class=\"ctx-img\" src=\"/assets/previews/action-list-in-context.png\" alt=\"Action Row stacked on two GCash screens: Data Processing, Profiling &amp; Analytics and Promos &amp; Rewards with illustrations, descriptions and toggles; and Lock Card, Set PIN with an Update PIN badge, and Deactivate Card with chevrons\" >",
+    "inContextNote": "How the Action Row appears in a real product screen — linked cards and bank accounts on My Linked Accounts, and a settings menu of profile and rewards rows.",
+    "inContextHtml": "<img class=\"ctx-img\" src=\"/assets/previews/action-list-in-context.png\" alt=\"Action Rows on two GCash screens: My Linked Accounts with a GCash Cards section holding GCash Mastercard and GCash American Express Virtual Pay, each masked to 3822 with a green Active pill, above a Bank Accounts section listing Bank of the Philippine Islands and Unionbank of the Philippines; and a settings menu of Profile Limits, My QR Codes, GScore, Alipay+, Promos, Voucher Pocket, Partner Merchant and Refer Friends, each with a chevron\" >",
     "inContextImage": "",
     "inContextAlt": "",
     "livePreviewHtml": "<div class=\"demo-layout\"><div class=\"demo-preview\" id=\"arow-demo-preview\"><div class=\"eb-preview eb-preview-arow eb-preview-arow--cta eb-preview-arow--compact\"><span class=\"eb-preview-arow__asset\" aria-hidden=\"true\"></span><div class=\"eb-preview-arow__text\"><p class=\"eb-preview-arow__label\">Label</p><p class=\"eb-preview-arow__description\">description</p></div><div class=\"eb-preview-arow__trailing\"><span class=\"eb-preview-arow__cta\">CTA</span><svg class=\"eb-preview-arow__chevron\" viewBox=\"0 0 32 32\" fill=\"none\" aria-hidden=\"true\"><path d=\"M13 23L20 16L13 9\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></div></div></div><div class=\"demo-figma-panel\"><div class=\"demo-panel-section\"><div class=\"demo-panel-heading\">Properties</div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">TrailingContent</span><select id=\"arow-ctrl-trailing\" class=\"demo-panel-select\" onchange=\"_arowUpdate()\"><option value=\"cta\" selected=\"\">CTA</option><option value=\"counter\">Counter</option></select></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">State</span><select id=\"arow-ctrl-state\" class=\"demo-panel-select\" onchange=\"_arowUpdate()\"><option value=\"default\" selected=\"\">Default</option><option value=\"pressed\">Pressed</option><option value=\"disabled\">Disabled</option><option value=\"loading\">Loading</option></select></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">Density</span><select id=\"arow-ctrl-density\" class=\"demo-panel-select\" onchange=\"_arowUpdate()\"><option value=\"compact\" selected=\"\">Compact</option><option value=\"expanded\">Expanded</option></select></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">hasDescription</span><select id=\"arow-ctrl-hasdescription\" class=\"demo-panel-select\" onchange=\"_arowUpdate()\"><option value=\"true\" selected=\"\">True</option><option value=\"false\">False</option></select></div></div><div class=\"demo-panel-section\"><div class=\"demo-panel-heading\">Content</div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">Label</span><input type=\"text\" id=\"arow-ctrl-label\" class=\"demo-panel-select demo-panel-input\" value=\"Label\" oninput=\"_arowUpdate()\"></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">Description</span><input type=\"text\" id=\"arow-ctrl-description\" class=\"demo-panel-select demo-panel-input\" value=\"description\" oninput=\"_arowUpdate()\"></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">CTA label</span><input type=\"text\" id=\"arow-ctrl-cta\" class=\"demo-panel-select demo-panel-input\" value=\"CTA\" oninput=\"_arowUpdate()\"></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">Count</span><input type=\"text\" id=\"arow-ctrl-count\" class=\"demo-panel-select demo-panel-input\" value=\"0\" oninput=\"_arowUpdate()\"></div></div></div></div>",
@@ -1386,19 +1387,27 @@
     "usageGuidelines": [
       {
         "doText": "Use CTA when the row carries a second action beside the tap, and keep it to one word.",
-        "dontText": "Don’t use CTA to repeat what tapping the row already does."
+        "dontText": "Don’t use CTA to repeat what tapping the row already does.",
+        "doImage": "/assets/previews/action-list-g1-do.png",
+        "dontImage": "/assets/previews/action-list-g1-dont.png"
       },
       {
         "doText": "Use Counter for unread or pending counts; the pill is 24 px and takes up to two digits.",
-        "dontText": "Don’t put text or a status word in the Counter."
+        "dontText": "Don’t put text or a status word in the Counter.",
+        "doImage": "/assets/previews/action-list-g2-do.png",
+        "dontImage": "/assets/previews/action-list-g2-dont.png"
       },
       {
         "doText": "Use Expanded in Settings and Profile menus, Compact inside dense lists.",
-        "dontText": "Don’t mix Compact and Expanded rows in one list."
+        "dontText": "Don’t mix Compact and Expanded rows in one list.",
+        "doImage": "/assets/previews/action-list-g3-do.png",
+        "dontImage": "/assets/previews/action-list-g3-dont.png"
       },
       {
         "doText": "Turn hasDescription off when the label says everything.",
-        "dontText": "Don’t leave the Description as filler under a self-explanatory label."
+        "dontText": "Don’t leave the Description as filler under a self-explanatory label.",
+        "doImage": "/assets/previews/action-list-g4-do.png",
+        "dontImage": "/assets/previews/action-list-g4-dont.png"
       }
     ],
     "scorecard": [

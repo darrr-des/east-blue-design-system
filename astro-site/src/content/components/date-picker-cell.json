@@ -20,7 +20,8 @@
       "text": "One component for both kinds: <code>Kind</code> × <code>Role</code> × <code>Selection</code> × <code>isDisabled</code>, 16 of 60 built on purpose. The range strip bleeds 10px past the cell to meet its neighbour. All four traits pass and C1–C6 are Ready."
     },
     "navGroup": "Date Picker",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/date-picker-cell-cover.png"
   },
   "overview": {
     "inContextNote": "How the Date Picker - Cell appears in a real product screen — every square in these three calendars is one, covering Today, a selected range, Prev-Next days and the MonthYear kind. It shares the Date Picker - Calendar screen.",
@@ -1104,15 +1105,21 @@
     "usageGuidelines": [
       {
         "doText": "Use Prev-Next for days belonging to the neighbouring month — they stay tappable.",
-        "dontText": "Don't use Disabled for adjacent-month days; disabled means unavailable."
+        "dontText": "Don't use Disabled for adjacent-month days; disabled means unavailable.",
+        "doImage": "/assets/previews/date-picker-cell-g1-do.png",
+        "dontImage": "/assets/previews/date-picker-cell-g1-dont.png"
       },
       {
         "doText": "Let Selected carry the pressed meaning — tapping a cell selects it.",
-        "dontText": "Don't add a separate pressed style that competes with selection."
+        "dontText": "Don't add a separate pressed style that competes with selection.",
+        "doImage": "/assets/previews/date-picker-cell-g2-do.png",
+        "dontImage": "/assets/previews/date-picker-cell-g2-dont.png"
       },
       {
         "doText": "Keep range selections on Day cells.",
-        "dontText": "Don't try to range-select months or years; those views pick one value."
+        "dontText": "Don't try to range-select months or years; those views pick one value.",
+        "doImage": "/assets/previews/date-picker-cell-g3-do.png",
+        "dontImage": "/assets/previews/date-picker-cell-g3-dont.png"
       }
     ],
     "scorecard": [

@@ -20,7 +20,8 @@
       "text": "Seven instances form the weekday strip of <a href=\"/components/date-picker-calendar\">Date Picker - Calendar</a>’s Day mode. It shares the cell’s 32×32 footprint so the columns line up, and is Bold against their SemiBold. All four traits pass."
     },
     "navGroup": "Date Picker",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/date-picker-header-cover.png"
   },
   "overview": {
     "inContextNote": "How the Date Picker - Header appears in a real product screen — the Su to Sa strip above the day grid. It shares the Date Picker - Calendar screen.",
@@ -384,11 +385,15 @@
     "usageGuidelines": [
       {
         "doText": "Take the labels from the platform's calendar symbols so they follow the user's locale and first-day-of-week.",
-        "dontText": "Don't hardcode Su–Sa; not every locale starts the week on Sunday."
+        "dontText": "Don't hardcode Su–Sa; not every locale starts the week on Sunday.",
+        "doImage": "/assets/previews/date-picker-header-g1-do.png",
+        "dontImage": "/assets/previews/date-picker-header-g1-dont.png"
       },
       {
         "doText": "Keep the 32×32 footprint so the header aligns with the day columns.",
-        "dontText": "Don't let the header set its own width — the grid columns will drift."
+        "dontText": "Don't let the header set its own width — the grid columns will drift.",
+        "doImage": "/assets/previews/date-picker-header-g2-do.png",
+        "dontImage": "/assets/previews/date-picker-header-g2-dont.png"
       }
     ],
     "scorecard": [

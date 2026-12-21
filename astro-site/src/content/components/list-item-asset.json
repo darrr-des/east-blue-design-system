@@ -20,7 +20,8 @@
       "text": "One <code>Type</code> axis with eight values: four status markers in two tones, three list decorations, and <code>Slot</code>, whose <code>⤷ IconSlot</code> takes anything the enum does not cover. All four traits pass and C1–C6 are Ready."
     },
     "navGroup": "List",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/list-item-asset-cover.png"
   },
   "overview": {
     "inContextNote": "How the List Item - Asset appears in a real product screen — the Check marker beside each accepted document on a requirements list.",
@@ -1590,19 +1591,27 @@
     "usageGuidelines": [
       {
         "doText": "Pick one marker type and use it for every item in the list.",
-        "dontText": "Don't mix types in one list — the versions are 9 to 16 wide and the labels stop aligning."
+        "dontText": "Don't mix types in one list — the versions are 9 to 16 wide and the labels stop aligning.",
+        "doImage": "/assets/previews/list-item-asset-g1-do.png",
+        "dontImage": "/assets/previews/list-item-asset-g1-dont.png"
       },
       {
         "doText": "Use CheckPositive when success is the point, Check when the item is merely done.",
-        "dontText": "Don't use the tones decoratively — they read as status."
+        "dontText": "Don't use the tones decoratively — they read as status.",
+        "doImage": "/assets/previews/list-item-asset-g2-do.png",
+        "dontImage": "/assets/previews/list-item-asset-g2-dont.png"
       },
       {
         "doText": "Reach for the slot when the enum has no marker for the job.",
-        "dontText": "Don't add a ninth version for a one-off icon."
+        "dontText": "Don't add a ninth version for a one-off icon.",
+        "doImage": "/assets/previews/list-item-asset-g3-do.png",
+        "dontImage": "/assets/previews/list-item-asset-g3-dont.png"
       },
       {
         "doText": "Override #number per item.",
-        "dontText": "Don't leave every row showing \"1.\"."
+        "dontText": "Don't leave every row showing \"1.\".",
+        "doImage": "/assets/previews/list-item-asset-g4-do.png",
+        "dontImage": "/assets/previews/list-item-asset-g4-dont.png"
       }
     ],
     "scorecard": [

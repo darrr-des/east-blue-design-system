@@ -20,7 +20,8 @@
       "text": "<code>⤷ TransactionSlot</code> holds <code>Modal - Transaction Receipt Entry</code> rows above a copyable reference and a <code>⤷ ActionSlot</code> of <code>Button_New</code>, with <code>ActionOrientation</code>, <code>hasDescription</code> and <code>hasReferenceNo</code>."
     },
     "navGroup": "Modal",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/modal-transaction-receipt-cover.png"
   },
   "overview": {
     "inContextNote": "How the transaction receipt modal appears in a real product screen — Transaction details opened over the Transaction History list.",
@@ -994,19 +995,27 @@
     "usageGuidelines": [
       {
         "doText": "Use vertical actions when both labels are long or the secondary action matters.",
-        "dontText": "Don't use horizontal actions with labels that will truncate at 132px."
+        "dontText": "Don't use horizontal actions with labels that will truncate at 132px.",
+        "doImage": "/assets/previews/modal-transaction-receipt-g1-do.png",
+        "dontImage": "/assets/previews/modal-transaction-receipt-g1-dont.png"
       },
       {
         "doText": "Fill the slot with entry instances so type and colour stay inherited.",
-        "dontText": "Don't detach a row to change one value — override the text on the instance."
+        "dontText": "Don't detach a row to change one value — override the text on the instance.",
+        "doImage": "/assets/previews/modal-transaction-receipt-g2-do.png",
+        "dontImage": "/assets/previews/modal-transaction-receipt-g2-dont.png"
       },
       {
         "doText": "Keep the reference number in the grey strip where the copy control lives.",
-        "dontText": "Don't add the reference as a fourth row in the transaction slot; it has different behaviour."
+        "dontText": "Don't add the reference as a fourth row in the transaction slot; it has different behaviour.",
+        "doImage": "/assets/previews/modal-transaction-receipt-g3-do.png",
+        "dontImage": "/assets/previews/modal-transaction-receipt-g3-dont.png"
       },
       {
         "doText": "Pair the modal with Overlay for the scrim.",
-        "dontText": "Don't build a scrim into the card — this component is the card only."
+        "dontText": "Don't build a scrim into the card — this component is the card only.",
+        "doImage": "/assets/previews/modal-transaction-receipt-g4-do.png",
+        "dontImage": "/assets/previews/modal-transaction-receipt-g4-dont.png"
       }
     ],
     "scorecard": [

@@ -20,7 +20,8 @@
       "text": "Two booleans became one <code>State</code> setting, matching the field trigger, and <code>hasCaret</code> adds the disclosure indicator that marks the chip as a control. 6 of 6 built. All four traits pass and C1–C6 are Ready."
     },
     "navGroup": "Date Picker",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/date-picker-header-trigger-cover.png"
   },
   "overview": {
     "inContextNote": "How the Date Picker - Header Trigger appears in a real product screen — the Month and 2026 chips that open the Month and Year pickers. It shares the Date Picker - Calendar screen.",
@@ -552,11 +553,15 @@
     "usageGuidelines": [
       {
         "doText": "Turn the caret on wherever the chip opens a view.",
-        "dontText": "Don't ship a bare chip that looks identical to a static label."
+        "dontText": "Don't ship a bare chip that looks identical to a static label.",
+        "doImage": "/assets/previews/date-picker-header-trigger-g1-do.png",
+        "dontImage": "/assets/previews/date-picker-header-trigger-g1-dont.png"
       },
       {
         "doText": "Keep both chips in Default while the calendar is on the day view.",
-        "dontText": "Don't use Pressed to mark which view is open — that's a selection meaning on a momentary state."
+        "dontText": "Don't use Pressed to mark which view is open — that's a selection meaning on a momentary state.",
+        "doImage": "/assets/previews/date-picker-header-trigger-g2-do.png",
+        "dontImage": "/assets/previews/date-picker-header-trigger-g2-dont.png"
       }
     ],
     "scorecard": [

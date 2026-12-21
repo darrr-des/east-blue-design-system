@@ -797,7 +797,7 @@
         "doText": "Use it when people can select several options, or none.",
         "dontText": "Don’t use it for a single on/off setting that applies right away — use Toggle.",
         "doImage": "/assets/previews/checkbox-g2-do.png",
-        "dontImage": "/assets/previews/checkbox-g2-dont.png"
+        "dontImage": "/assets/previews/checkbox-g1-dont.png"
       },
       {
         "doText": "Use indeterminate on a “select all” box when only some of the items below it are selected.",
@@ -807,7 +807,7 @@
         "doText": "Pair the box with a label — use Checkbox Item for a labelled row.",
         "dontText": "Don’t place a bare box beside loose text.",
         "doImage": "/assets/previews/checkbox-g1-do.png",
-        "dontImage": "/assets/previews/checkbox-g1-dont.png"
+        "dontImage": "/assets/previews/checkbox-g2-dont.png"
       },
       {
         "doText": "Give the Small (16px) box a touch area of at least 44pt / 48dp.",

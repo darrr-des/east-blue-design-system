@@ -20,7 +20,8 @@
       "text": "Size × isPressed × Appearance × TopElement gives 24 variants, with hasDescription and hasTextLink booleans, two slots and three text properties. Every criterion is ready; nothing outstanding."
     },
     "navGroup": "Carousel",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/carousel-item-cover.png"
   },
   "overview": {
     "inContextNote": "How the Carousel Item appears in a real product screen — promo banners on the investment screens, one Light with a preamble, one Dark with a description.",
@@ -1373,19 +1374,27 @@
     "usageGuidelines": [
       {
         "doText": "Pick <code>Appearance</code> by the surface you want, not the text. <code>Dark</code> is a dark card with light copy.",
-        "dontText": "Don't map it from the old <code>mode</code> setting by memory. <code>mode=Light Text</code> is <code>Appearance=Dark</code> — the two are named for opposite things."
+        "dontText": "Don't map it from the old <code>mode</code> setting by memory. <code>mode=Light Text</code> is <code>Appearance=Dark</code> — the two are named for opposite things.",
+        "doImage": "/assets/previews/carousel-item-g1-do.png",
+        "dontImage": "/assets/previews/carousel-item-g1-dont.png"
       },
       {
         "doText": "Drop artwork into the <code>Background</code> slot from the product's own asset pipeline.",
-        "dontText": "Don't bake artwork into the component. The slot is why one card serves every campaign."
+        "dontText": "Don't bake artwork into the component. The slot is why one card serves every campaign.",
+        "doImage": "/assets/previews/carousel-item-g2-do.png",
+        "dontImage": "/assets/previews/carousel-item-g2-dont.png"
       },
       {
         "doText": "Check the copy against the artwork you ship. The card tints the surface, not the image.",
-        "dontText": "Don't rely on the appearance alone for contrast — a busy photo can leave white text unreadable even on <code>Dark</code>."
+        "dontText": "Don't rely on the appearance alone for contrast — a busy photo can leave white text unreadable even on <code>Dark</code>.",
+        "doImage": "/assets/previews/carousel-item-g3-do.png",
+        "dontImage": "/assets/previews/carousel-item-g3-dont.png"
       },
       {
         "doText": "Use <code>Small</code> where the rail is tight; it keeps the same width and trims the description.",
-        "dontText": "Don't reach for it to fit longer copy. It gives the description less room, not more."
+        "dontText": "Don't reach for it to fit longer copy. It gives the description less room, not more.",
+        "doImage": "/assets/previews/carousel-item-g4-do.png",
+        "dontImage": "/assets/previews/carousel-item-g4-dont.png"
       }
     ],
     "scorecard": [
