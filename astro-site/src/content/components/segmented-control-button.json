@@ -20,11 +20,12 @@
       "text": "All four DS Health traits pass and nothing is open. Six variants cover <code>State</code> × <code>isActive</code>, including pressed-active, with token-bound fills and a token-bound outline on inactive segments."
     },
     "navGroup": "Toggle",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/segmented-control-button-cover.png"
   },
   "overview": {
     "inContextNote": "How the segmented control button appears in a real product screen — the two segments Repeat (active) and Schedule Once under Set Autoload Schedule.",
-    "inContextHtml": "<img class=\"ctx-img\" src=\"/assets/previews/segmented-control-in-context.png\" alt=\"Segmented Control Button shown on the GCash Autoload screen: an active filled Repeat segment beside an outlined Schedule Once segment under Set Autoload Schedule\" >",
+    "inContextHtml": "<img class=\"ctx-img\" src=\"/assets/previews/segmented-control-button-in-context.png\" alt=\"Segmented Control Button shown on the GCash Autoload screen: an active filled Repeat segment beside an outlined Schedule Once segment under Set Autoload Schedule\" >",
     "inContextImage": "",
     "inContextAlt": "",
     "livePreviewHtml": "<div class=\"demo-layout\"><div class=\"demo-preview\" id=\"scb-demo-preview\"><div style=\"display:inline-flex;border:1.5px solid #005CE5;border-radius:6px;overflow:hidden;font-family:'Proxima Soft', system-ui;\"><span style=\"background:#005CE5;color:#FFFFFF;font-weight:700;font-size:16px;padding:10px 16px;\">Active</span><span style=\"color:#005CE5;font-weight:700;font-size:16px;padding:10px 16px;\">Inactive</span></div></div><div class=\"demo-figma-panel\"><div class=\"demo-panel-section\"><div class=\"demo-panel-heading\">Properties</div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">State</span><span class=\"demo-panel-value\">Default · Pressed · Disabled</span></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">Active</span><span class=\"demo-panel-value\">true · false</span></div></div></div></div>",
@@ -627,19 +628,27 @@
     "usageGuidelines": [
       {
         "doText": "Let the parent <code>Segmented Control</code> own selection. <code>isActive</code> is <code>index == selectedIndex</code>, and <code>State</code> derives from the gesture and the enabled flag.",
-        "dontText": "Don’t place a segment on its own or drive <code>isActive</code> per instance — two active segments in one row is a state the component cannot express."
+        "dontText": "Don’t place a segment on its own or drive <code>isActive</code> per instance — two active segments in one row is a state the component cannot express.",
+        "doImage": "/assets/previews/segmented-control-button-g1-do.png",
+        "dontImage": "/assets/previews/segmented-control-button-g1-dont.png"
       },
       {
         "doText": "Treat the right-edge line as a divider between segments. It only renders on inactive segments, which is why it earns its place in a 3- or 4-segment control.",
-        "dontText": "Don’t read it as a border. The stroke is declared on all four sides but only the right one has weight, so an inactive segment is not outlined — it is separated."
+        "dontText": "Don’t read it as a border. The stroke is declared on all four sides but only the right one has weight, so an inactive segment is not outlined — it is separated.",
+        "doImage": "/assets/previews/segmented-control-button-g2-do.png",
+        "dontImage": "/assets/previews/segmented-control-button-g2-dont.png"
       },
       {
         "doText": "Keep labels short enough to fit at the row’s widest segment. The segment is 16px padding either side of the label and every segment shares the row’s width equally.",
-        "dontText": "Don’t rely on truncation. The label has no wrap or ellipsis treatment in any of the six variants, so an over-long label pushes the row past its container."
+        "dontText": "Don’t rely on truncation. The label has no wrap or ellipsis treatment in any of the six variants, so an over-long label pushes the row past its container.",
+        "doImage": "/assets/previews/segmented-control-button-g3-do.png",
+        "dontImage": "/assets/previews/segmented-control-button-g3-dont.png"
       },
       {
         "doText": "Disable the whole row when the choice is unavailable — <code>State=Disabled</code> mutes active and inactive alike, to <code>#9BC5FD</code>.",
-        "dontText": "Don’t disable a single segment to show it is unavailable. There is no per-segment disabled path, and a muted segment beside live ones reads as selected-but-faded."
+        "dontText": "Don’t disable a single segment to show it is unavailable. There is no per-segment disabled path, and a muted segment beside live ones reads as selected-but-faded.",
+        "doImage": "/assets/previews/segmented-control-button-g4-do.png",
+        "dontImage": "/assets/previews/segmented-control-button-g4-dont.png"
       }
     ],
     "scorecard": [

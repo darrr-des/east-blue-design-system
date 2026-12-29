@@ -20,7 +20,8 @@
       "text": "All four DS Health traits pass and nothing is open. Five independent axes — <code>Style</code>, <code>State</code>, <code>Size</code>, <code>isSelected</code>, <code>isError</code> — with a vector ring and dot at all three sizes, and a real Pressed state."
     },
     "navGroup": "Radio",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/radio-button-cover.png"
   },
   "overview": {
     "inContextNote": "How the radio button appears in real product screens — Yes / No answers on a Fill Information form, and a choice of when a recurring payment ends.",
@@ -1115,19 +1116,27 @@
     "usageGuidelines": [
       {
         "doText": "Use <code>Style=Check</code> for single-select list rows — settings pickers, option lists, and full-width choice rows where the checkmark reads as \"this one is chosen\" (the iOS picker convention).",
-        "dontText": "Don't use <code>Style=Check</code> in a form where real Checkboxes appear alongside it — the two become visually indistinguishable. Use <code>Style=Default</code> (filled dot) there; the dot is the universal single-select affordance."
+        "dontText": "Don't use <code>Style=Check</code> in a form where real Checkboxes appear alongside it — the two become visually indistinguishable. Use <code>Style=Default</code> (filled dot) there; the dot is the universal single-select affordance.",
+        "doImage": "/assets/previews/radio-button-g1-do.png",
+        "dontImage": "/assets/previews/radio-button-g1-dont.png"
       },
       {
         "doText": "Use <code>isError=true</code> together with <code>State=Default</code> or <code>Pressed</code> to flag a failed validation the user can still act on.",
-        "dontText": "Don't expect <code>Disabled + isError</code> — it ships no variants by design. A locked control gives the user no way to resolve the error, so surface the message elsewhere (e.g. a Callout or Alert) rather than on the radio."
+        "dontText": "Don't expect <code>Disabled + isError</code> — it ships no variants by design. A locked control gives the user no way to resolve the error, so surface the message elsewhere (e.g. a Callout or Alert) rather than on the radio.",
+        "doImage": "/assets/previews/radio-button-g2-do.png",
+        "dontImage": "/assets/previews/radio-button-g2-dont.png"
       },
       {
         "doText": "Pair <code>Size</code> to the surrounding text scale — Large (24) for 18px labels, Medium (20) for 16px, Small (16) for dense lists.",
-        "dontText": "Don't mix sizes within a single radio group — every option in one group should share the same <code>Size</code> and <code>Style</code>."
+        "dontText": "Don't mix sizes within a single radio group — every option in one group should share the same <code>Size</code> and <code>Style</code>.",
+        "doImage": "/assets/previews/radio-button-g3-do.png",
+        "dontImage": "/assets/previews/radio-button-g3-dont.png"
       },
       {
         "doText": "Reach for <code>Style=Check</code> only when the row is already selected-or-not; it exists in nine variants, all <code>isSelected=true</code>.",
-        "dontText": "Don't try to render an unselected or errored Check — Figma builds neither. Fall back to <code>Style=Default</code> for those states."
+        "dontText": "Don't try to render an unselected or errored Check — Figma builds neither. Fall back to <code>Style=Default</code> for those states.",
+        "doImage": "/assets/previews/radio-button-g4-do.png",
+        "dontImage": "/assets/previews/radio-button-g4-dont.png"
       }
     ],
     "scorecard": [

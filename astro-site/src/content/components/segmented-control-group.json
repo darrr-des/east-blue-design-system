@@ -20,7 +20,8 @@
       "text": "Nothing is open. A header and an exposed Segmented Control over a named <code>Slot Container</code>, shown by <code>hasSlotContainer</code>, that holds helper text, avatars or any content."
     },
     "navGroup": "Toggle",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/segmented-control-group-cover.png"
   },
   "overview": {
     "inContextNote": "How the segmented control group appears in a real product screen — Split amount on Create KKB, with Equally / By Item, a subtext line and the avatars of the people splitting.",
@@ -651,19 +652,21 @@
     "usageGuidelines": [
       {
         "doText": "Use the group when a segmented control needs a heading — it bundles <code>FormGroup Header</code> and <code>Segmented Control</code> over a <code>Slot Container</code> at a fixed rhythm.",
-        "dontText": "Don’t reach for it to get a bare segmented control. With no header to show, use <code>Segmented Control</code> directly — the group always renders its 22px header row."
+        "dontText": "Don’t reach for it to get a bare segmented control. With no header to show, use <code>Segmented Control</code> directly — the group always renders its 22px header row.",
+        "doImage": "/assets/previews/segmented-control-group-g1-do.png",
+        "dontImage": "/assets/previews/segmented-control-group-g1-dont.png"
       },
       {
         "doText": "Put helper or validation copy in the <code>Slot Container</code> as a Subtext Message, and turn the slot off with <code>hasSlotContainer</code> when there is nothing to show.",
-        "dontText": "Don’t put validation copy in the header. The header is <code>Primary/Label/Light/Small</code> at full-strength <code>#0A2757</code> and reads as a title, not a message."
+        "dontText": "Don’t put validation copy in the header. The header is <code>Primary/Label/Light/Small</code> at full-strength <code>#0A2757</code> and reads as a title, not a message.",
+        "doImage": "/assets/previews/segmented-control-group-g2-do.png",
+        "dontImage": "/assets/previews/segmented-control-group-g2-dont.png"
       },
       {
         "doText": "Use <code>Slot Container</code> for content that belongs to the selection — the recent-contact avatars it ships with are the reference case.",
-        "dontText": "Don’t leave <code>hasSlotContainer</code> off and expect the avatars to show. It defaults to <code>False</code>, so the slot and its three Avatars are invisible until a consumer opts in."
-      },
-      {
-        "doText": "Set the segment labels and the selected index in code.",
-        "dontText": "Don’t look for them in Figma. The nested <code>Segmented Control</code> is not exposed on the group, so segment count, labels and selection are all code-only — two segments is what the component draws."
+        "dontText": "Don’t leave <code>hasSlotContainer</code> off and expect the avatars to show. It defaults to <code>False</code>, so the slot and its three Avatars are invisible until a consumer opts in.",
+        "doImage": "/assets/previews/segmented-control-group-g3-do.png",
+        "dontImage": "/assets/previews/segmented-control-group-g3-dont.png"
       }
     ],
     "scorecard": [

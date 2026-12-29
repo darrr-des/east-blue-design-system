@@ -20,7 +20,8 @@
       "text": "All four DS Health traits pass and nothing is open. Three strength tiers — Weak 24%, Default 40%, Strong 56% — each bind their own semantic token, and the 360×800 default scales with its instance."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/overlay-cover.png"
   },
   "overview": {
     "inContextNote": "How the overlay appears in a real product screen — it dims the Tree Details page behind a modal, so the plant confirmation and its Okay button stand out.",
@@ -643,15 +644,21 @@
     "usageGuidelines": [
       {
         "doText": "Use Default under sheets and dialogs.",
-        "dontText": "Don’t use Weak under a dialog that needs focus."
+        "dontText": "Don’t use Weak under a dialog that needs focus.",
+        "doImage": "/assets/previews/overlay-g1-do.png",
+        "dontImage": "/assets/previews/overlay-g1-dont.png"
       },
       {
         "doText": "Use Strong over imagery or busy screens.",
-        "dontText": "Don’t stack two overlays — one scrim per surface."
+        "dontText": "Don’t stack two overlays — one scrim per surface.",
+        "doImage": "/assets/previews/overlay-g2-do.png",
+        "dontImage": "/assets/previews/overlay-g2-dont.png"
       },
       {
         "doText": "Size the scrim to the window, not the sheet.",
-        "dontText": "Don’t inset the scrim — it covers the safe areas too."
+        "dontText": "Don’t inset the scrim — it covers the safe areas too.",
+        "doImage": "/assets/previews/overlay-g3-do.png",
+        "dontImage": "/assets/previews/overlay-g3-dont.png"
       }
     ],
     "scorecard": [

@@ -20,13 +20,14 @@
       "text": "All four DS Health traits pass. The value is a continuous drag on <code>⤷ Track</code>, with Pressed and Disabled states and a switchable tooltip. Still to polish: the knob looks the same when Disabled, and focus is not specified."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/slider-cover.png"
   },
   "overview": {
-    "inContextNote": "The preview is draggable — grab the knob or press anywhere on the track, the same continuous model the slot gives you in Figma. Used where a value is approximate rather than typed — amount estimation, settings, filters. Contexts are illustrative; final screens will reference actual GCash patterns.",
+    "inContextNote": "Used where a value is approximate rather than typed — amount estimation, settings, filters. Contexts are illustrative; final screens will reference actual GCash patterns.",
     "inContextHtml": "",
-    "inContextImage": "",
-    "inContextAlt": "",
+    "inContextImage": "/assets/previews/slider-in-context.png",
+    "inContextAlt": "A GCash spending-limit screen: ₱ 750 at the top, the instruction “Move the slider to adjust how much you want to increase your limit.”, a slider at 50% with its tooltip reading 50%, a note that the request goes to a parent or guardian whose GCash account is connected, and a Request Increase button.",
     "livePreviewHtml": "<div class=\"demo-layout\"><div class=\"demo-preview\" id=\"sldr-demo-preview\"><div class=\"eb-preview-sldr eb-preview-sldr--default\" data-sldr=\"demo\"><div class=\"eb-preview-sldr__track\"><div class=\"eb-preview-sldr__fill\"><div class=\"eb-preview-sldr__tooltip\"><span class=\"eb-preview-sldr__pct\">10%</span></div><div class=\"eb-preview-sldr__knob\"></div></div></div></div></div><div class=\"demo-figma-panel\"><div class=\"demo-panel-section\"><div class=\"demo-panel-heading\">Properties</div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">State</span><select id=\"sldr-ctrl-state\" class=\"demo-panel-select\" onchange=\"_sldrUpdate()\"><option value=\"default\" selected=\"\">Default</option><option value=\"disabled\">Disabled</option><option value=\"pressed\">Pressed</option></select></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">hasTooltip</span><select id=\"sldr-ctrl-hastooltip\" class=\"demo-panel-select\" onchange=\"_sldrUpdate()\"><option value=\"false\">false</option><option value=\"true\" selected=\"\">true</option></select></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">Value</span><span class=\"demo-panel-note\">drag the knob</span></div></div></div></div>",
     "traits": [
       {
@@ -1099,19 +1100,27 @@
     "usageGuidelines": [
       {
         "doText": "Use a slider where the value is approximate — estimation, filtering, settings.",
-        "dontText": "Don't use one where an exact figure matters; a field is faster and more accurate."
+        "dontText": "Don't use one where an exact figure matters; a field is faster and more accurate.",
+        "doImage": "/assets/previews/slider-g1-do.png",
+        "dontImage": "/assets/previews/slider-g1-dont.png"
       },
       {
         "doText": "Leave 23px of clearance above when the tooltip is on.",
-        "dontText": "Don't place it directly under other content — the bubble sits outside the component's box."
+        "dontText": "Don't place it directly under other content — the bubble sits outside the component's box.",
+        "doImage": "/assets/previews/slider-g2-do.png",
+        "dontImage": "/assets/previews/slider-g2-dont.png"
       },
       {
         "doText": "Let the slider fill the width it is given.",
-        "dontText": "Don't fix its width — the value's position stops meaning anything at another screen size."
+        "dontText": "Don't fix its width — the value's position stops meaning anything at another screen size.",
+        "doImage": "/assets/previews/slider-g3-do.png",
+        "dontImage": "/assets/previews/slider-g3-dont.png"
       },
       {
         "doText": "Switch the tooltip off when a nearby label already shows the value.",
-        "dontText": "Don't show the same number twice."
+        "dontText": "Don't show the same number twice.",
+        "doImage": "/assets/previews/slider-g4-do.png",
+        "dontImage": "/assets/previews/slider-g4-dont.png"
       }
     ],
     "scorecard": [

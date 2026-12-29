@@ -20,11 +20,12 @@
       "text": "Nothing is open. <code>numberOfTabs</code> gives 2, 3 or 4 text segments by design, each filling the width evenly, built from Segmented Control Button instances with every value token-bound."
     },
     "navGroup": "Toggle",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/toggle-segmented-control-cover.png"
   },
   "overview": {
     "inContextNote": "How the segmented control appears in a real product screen — a two-tab control choosing between Repeat and Schedule Once on Autoload.",
-    "inContextHtml": "<img class=\"ctx-img\" src=\"/assets/previews/segmented-control-in-context.png\" alt=\"Segmented Control shown on the GCash Autoload screen: two tabs, Repeat selected and Schedule Once unselected, under Set Autoload Schedule with the subtext Schedule recurring load\" >",
+    "inContextHtml": "<img class=\"ctx-img\" src=\"/assets/previews/toggle-segmented-control-in-context.png\" alt=\"Segmented Control shown on the GCash Autoload screen: two tabs, Repeat selected and Schedule Once unselected, under Set Autoload Schedule and above the Start Date and Frequency fields\" >",
     "inContextImage": "",
     "inContextAlt": "",
     "livePreviewHtml": "<div class=\"demo-layout\"><div class=\"demo-preview\" id=\"tsc-demo-preview\"></div><div class=\"demo-figma-panel\"><div class=\"demo-panel-section\"><div class=\"demo-panel-heading\">Properties</div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">numberOfTabs</span><select class=\"demo-panel-select\" id=\"tsc-demo-tabs\" onchange=\"_tscDemo.numberOfTabs=this.value;updateToggleSegmentedControlDemo()\"><option value=\"2\" selected=\"\">2</option><option value=\"3\">3</option><option value=\"4\">4</option></select></div></div></div></div>",
@@ -604,19 +605,27 @@
     "usageGuidelines": [
       {
         "doText": "Use it for 2 to 4 mutually exclusive views of the same content — a filter across one list, a period switch on one chart.",
-        "dontText": "Don’t use it for navigation between unrelated screens. It is a single-select filter, and the whole row is one control."
+        "dontText": "Don’t use it for navigation between unrelated screens. It is a single-select filter, and the whole row is one control.",
+        "doImage": "/assets/previews/toggle-segmented-control-g1-do.png",
+        "dontImage": "/assets/previews/toggle-segmented-control-g1-dont.png"
       },
       {
         "doText": "Keep labels short enough to fit the narrowest segment. At 4 tabs each segment is 78 wide with 16px padding either side, leaving 46 for the text.",
-        "dontText": "Don’t rely on truncation. No variant has a wrap or ellipsis treatment, so an over-long label pushes past its segment."
+        "dontText": "Don’t rely on truncation. No variant has a wrap or ellipsis treatment, so an over-long label pushes past its segment.",
+        "doImage": "/assets/previews/toggle-segmented-control-g2-do.png",
+        "dontImage": "/assets/previews/toggle-segmented-control-g2-dont.png"
       },
       {
         "doText": "Stay inside 2–4 segments. That is what Figma builds, and the widths divide 312 exactly at each count.",
-        "dontText": "Don’t hand-build a 5-segment control. Nothing in the DS covers it, and the segment width stops being a clean division of 312."
+        "dontText": "Don’t hand-build a 5-segment control. Nothing in the DS covers it, and the segment width stops being a clean division of 312.",
+        "doImage": "/assets/previews/toggle-segmented-control-g3-do.png",
+        "dontImage": "/assets/previews/toggle-segmented-control-g3-dont.png"
       },
       {
         "doText": "Disable the whole control when the choice is unavailable, and set selection from the parent.",
-        "dontText": "Don’t expect Figma to show you a disabled or pressed control. Those states live on the nested Segmented Control Button and are not exposed here — the first segment is active in all three variants."
+        "dontText": "Don’t expect Figma to show you a disabled or pressed control. Those states live on the nested Segmented Control Button and are not exposed here — the first segment is active in all three variants.",
+        "doImage": "/assets/previews/toggle-segmented-control-g4-do.png",
+        "dontImage": "/assets/previews/toggle-segmented-control-g4-dont.png"
       }
     ],
     "scorecard": [

@@ -20,11 +20,12 @@
       "text": "All four DS Health traits pass and nothing is open. <code>Style</code>, <code>State</code>, <code>Size</code>, <code>isSelected</code> and <code>isError</code> mirror the Radio Button atom across all 39 variants, with the radio paired to the label size."
     },
     "navGroup": "Radio",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/radio-button-with-label-cover.png"
   },
   "overview": {
     "inContextNote": "How the radio button with label appears in real product screens — each Yes / No answer on Fill Information, and each End option on a recurring payment, is a radio with its label.",
-    "inContextHtml": "<img class=\"ctx-img\" src=\"/assets/previews/radio-button-in-context.png\" alt=\"Radio Button with Label rows on two GCash screens: Yes and No for the PEP and beneficial ownership questions on Fill Information, and On a specific date, After a number of payments and No end date on a recurring payment\" >",
+    "inContextHtml": "<img class=\"ctx-img\" src=\"/assets/previews/radio-button-with-label-in-context.png\" alt=\"Radio Button with Label rows on two GCash screens: Yes and No for the PEP and beneficial ownership questions on Fill Information, and On a specific date, After a number of payments and No end date on a recurring payment\" >",
     "inContextImage": "",
     "inContextAlt": "",
     "livePreviewHtml": "<div class=\"demo-layout\"><div class=\"demo-preview\" id=\"rbl-demo-preview\"><div style=\"display:inline-flex;gap:12px;align-items:center;padding:4px 0;\"><div style=\"display:flex;align-items:center;\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"none\" stroke=\"#D7E0EF\" stroke-width=\"2\"></circle></svg></div><div style=\"color:#445C85;font-family:'Proxima Soft', system-ui;font-weight:600;font-size:14px;line-height:16px;letter-spacing:0.25px;\">Label</div></div></div><div class=\"demo-figma-panel\"><div class=\"demo-panel-section\"><div class=\"demo-panel-heading\">Proposed API</div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">size</span><select class=\"demo-panel-select\" id=\"rbl-demo-size\" onchange=\"updateRBLDemo()\"><option value=\"default\" selected=\"\">default</option><option value=\"large\">large</option></select></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">isError</span><select class=\"demo-panel-select\" id=\"rbl-demo-error\" onchange=\"updateRBLDemo()\"><option value=\"false\" selected=\"\">false</option><option value=\"true\">true</option></select></div><div class=\"demo-panel-row\"><span class=\"demo-panel-label\">selected</span><select class=\"demo-panel-select\" id=\"rbl-demo-selected\" onchange=\"updateRBLDemo()\"><option value=\"false\" selected=\"\">false</option><option value=\"true\">true</option></select></div></div></div></div>",
@@ -1023,19 +1024,27 @@
     "usageGuidelines": [
       {
         "doText": "Use it when people pick one option from a short list they should see all at once.",
-        "dontText": "Don’t use it when people can pick more than one — use Checkbox Item."
+        "dontText": "Don’t use it when people can pick more than one — use Checkbox Item.",
+        "doImage": "/assets/previews/radio-button-with-label-g1-do.png",
+        "dontImage": "/assets/previews/radio-button-with-label-g1-dont.png"
       },
       {
         "doText": "Write the label as the option itself — “Pay with GCash”, “Yes”, “No”.",
-        "dontText": "Don’t put helper text in the label; add a Subtext Message under the group instead."
+        "dontText": "Don’t put helper text in the label; add a Subtext Message under the group instead.",
+        "doImage": "/assets/previews/radio-button-with-label-g2-do.png",
+        "dontImage": "/assets/previews/radio-button-with-label-g2-dont.png"
       },
       {
         "doText": "Keep one Size and one Style across a group.",
-        "dontText": "Don’t mix Sizes or Styles within a single group of options."
+        "dontText": "Don’t mix Sizes or Styles within a single group of options.",
+        "doImage": "/assets/previews/radio-button-with-label-g3-do.png",
+        "dontImage": "/assets/previews/radio-button-with-label-g3-dont.png"
       },
       {
         "doText": "Make the whole row — radio and label — the tap target.",
-        "dontText": "Don’t leave only the radio tappable; at 16–24px it is too small on its own."
+        "dontText": "Don’t leave only the radio tappable; at 16–24px it is too small on its own.",
+        "doImage": "/assets/previews/radio-button-with-label-g4-do.png",
+        "dontImage": "/assets/previews/radio-button-with-label-g4-dont.png"
       }
     ],
     "scorecard": [

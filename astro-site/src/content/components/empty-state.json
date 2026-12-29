@@ -20,7 +20,8 @@
       "text": "<code>Style</code> × <code>VisualType</code> makes a 2 × 2, <code>hasButton</code> shows or hides the action, and the visual and the action are Figma slots (<code>⤷ VisualSlot</code>, <code>⤷ ActionSlot</code>)."
     },
     "navGroup": "",
-    "navIconSvg": ""
+    "navIconSvg": "",
+    "coverImage": "/assets/previews/empty-state-cover.png"
   },
   "overview": {
     "inContextNote": "How the empty state appears in real product screens — a no-results search on My GInsure, and an empty Request Sent tab on Request Money.",
@@ -886,11 +887,15 @@
     "usageGuidelines": [
       {
         "doText": "Use for first-run, no-results, and \"nothing here yet\" surfaces. Always include a primary action when the user can take a step to fill the empty state.",
-        "dontText": "Use as an error surface — use Inline Message (error type) or a Toast. Empty State assumes the absence of content is expected, not a failure."
+        "dontText": "Use as an error surface — use Inline Message (error type) or a Toast. Empty State assumes the absence of content is expected, not a failure.",
+        "doImage": "/assets/previews/empty-state-g1-do.png",
+        "dontImage": "/assets/previews/empty-state-g1-dont.png"
       },
       {
         "doText": "Pick either icon or illustration. Don't stack both — the duplication adds visual noise without adding meaning.",
-        "dontText": "Leave the description blank — a one-line context sentence (\"Your transactions will show up here\") teaches the user what the feature does."
+        "dontText": "Leave the description blank — a one-line context sentence (\"Your transactions will show up here\") teaches the user what the feature does.",
+        "doImage": "/assets/previews/empty-state-g2-do.png",
+        "dontImage": "/assets/previews/empty-state-g2-dont.png"
       }
     ],
     "scorecard": [

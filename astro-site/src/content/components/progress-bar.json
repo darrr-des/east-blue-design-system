@@ -20,7 +20,8 @@
       "text": "Nothing is open. <code>Progress</code> steps 0–100 in tens by design; the <code>track</code> and <code>fill</code> are vector lines bound to colour variables, which carry the success and error looks."
     },
     "navGroup": "",
-    "navIconSvg": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"3\" y=\"14\" width=\"26\" height=\"4\" rx=\"2\" fill=\"#D2E5FF\"/>\n      <rect x=\"3\" y=\"14\" width=\"15\" height=\"4\" rx=\"2\" fill=\"#005CE5\"/>\n    </svg>"
+    "navIconSvg": "<svg width=\"36\" height=\"36\" viewBox=\"0 0 32 32\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <rect x=\"3\" y=\"14\" width=\"26\" height=\"4\" rx=\"2\" fill=\"#D2E5FF\"/>\n      <rect x=\"3\" y=\"14\" width=\"15\" height=\"4\" rx=\"2\" fill=\"#005CE5\"/>\n    </svg>",
+    "coverImage": "/assets/previews/progress-bar-cover.png"
   },
   "overview": {
     "inContextNote": "How the progress bar appears in a real product screen — the GCredit credit-limit bar, showing ₱3,311.00 used out of 10,000.00.",
@@ -561,19 +562,27 @@
     "usageGuidelines": [
       {
         "doText": "Use it for a known, measurable amount — a credit limit used, steps of a task completed.",
-        "dontText": "Don’t use it for an open-ended wait. The set has no indeterminate state; use a loader instead."
+        "dontText": "Don’t use it for an open-ended wait. The set has no indeterminate state; use a loader instead.",
+        "doImage": "/assets/previews/progress-bar-g1-do.png",
+        "dontImage": "/assets/previews/progress-bar-g1-dont.png"
       },
       {
         "doText": "Show the value next to the bar, as GCredit does with ₱3,311.00 of 10,000.00.",
-        "dontText": "Don’t rely on the bar alone to tell people an amount — it carries no text."
+        "dontText": "Don’t rely on the bar alone to tell people an amount — it carries no text.",
+        "doImage": "/assets/previews/progress-bar-g2-do.png",
+        "dontImage": "/assets/previews/progress-bar-g2-dont.png"
       },
       {
         "doText": "Show success or error by switching the track and fill colours.",
-        "dontText": "Don’t invent new colours or ask for a new variant for each status."
+        "dontText": "Don’t invent new colours or ask for a new variant for each status.",
+        "doImage": "/assets/previews/progress-bar-g3-do.png",
+        "dontImage": "/assets/previews/progress-bar-g3-dont.png"
       },
       {
         "doText": "Let the bar fill the width of its container.",
-        "dontText": "Don’t give it a fixed width that leaves it short or overflowing on other screens."
+        "dontText": "Don’t give it a fixed width that leaves it short or overflowing on other screens.",
+        "doImage": "/assets/previews/progress-bar-g4-do.png",
+        "dontImage": "/assets/previews/progress-bar-g4-dont.png"
       }
     ],
     "scorecard": [
